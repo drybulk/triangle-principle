@@ -1,0 +1,13 @@
+seed,projection,a,b
+1,read,GG,D
+2,read,G,A
+3,G,B,F#
+3,G,cc,GG
+3,G,cc,f
+3,F,B,F#
+3,F,cc,GG
+3,F,cc,f
+3,read,B,F#
+3,read,D,dd
+3,read,cc,GG
+3,read,cc,f

@@ -4,6 +4,12 @@
 
 [핵심 원리](PRINCIPLE.md) · [G3 v1.0](g3.py) · [21회차 · 관측을 한 박동 늦추면](studies/021/README.md) · [20회차 연구](studies/020/README.md) · [실험 데이터](data/README.md) · [체험판 코드](studio/)
 
+## 29회차 · 한 변에 여러 사건이 도착하면
+
+[예약 처리와 유효 삼각형 주기](studies/029/README.md) · [실연 시각 검산](studies/029/PIANO.md) · [세 규칙 대조 청취](studies/029/listen-029.html)
+
+같은 변에서 같은 시각에 일어나는 사건은 합쳐도 이후 삼각형이 같았다. 1번 곡에서는 유효 삼각형이 647.5단위마다 돌아오는 동안 사건 수는 계속 늘었다.
+
 ## 28회차 · 세 번째 변이 다음 전제가 되기까지
 
 [비동기 시계와 19번 곡의 반복](studies/028/README.md) · [코랄과 피아노 실연 듣기](studies/028/listen-028.html)
