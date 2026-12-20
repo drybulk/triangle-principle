@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>두 박자 사이 · 다시 25</title>
+<style>
+:root{color-scheme:dark;--ink:#f5f4ef;--dim:#b4bfc9;--edge:#35414e;--a:#74ebcf;--b:#ffc481;--c:#d6bcff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 10% 5%,#19353a,transparent 60%),#09121b;color:var(--ink);font:15px/1.55 system-ui,sans-serif;word-break:keep-all;font-variant-numeric:tabular-nums}
+main{max-width:1040px;margin:auto;padding:24px 18px 46px}h1,h2,p{margin:0}h1{letter-spacing:-.045em;font-size:clamp(26px,4vw,42px)}h2{font-size:18px}small,.note,p,summary{color:var(--dim)}.kicker{color:var(--a);font:bold 12px monospace;letter-spacing:2px}
+.flex,header,nav,.stats,.mixer{display:flex;gap:8px;align-items:center;flex-wrap:wrap}header,.stats{justify-content:space-between}nav{margin:16px 0 12px}
+button,select{border:1px solid #43515f;border-radius:9px;color:inherit;background:#14232e;font:inherit;min-height:40px;padding:5px 12px;cursor:pointer}button:hover,select:hover{border-color:#97abb8}button[aria-pressed=true]{border-color:var(--a);color:var(--a);background:#173836}
+#play{background:var(--a);color:#071821;font-weight:750;min-width:100px}.space{flex:1}#step{font:700 18px monospace;color:var(--b)}.mixer{font-size:13px;margin:8px 0}
+#rail{display:flex;gap:4px;margin:13px 0 6px}#rail button{padding:0;flex:1;position:relative;background:#172530;overflow:hidden;border:0;height:57px;min-width:0;border-radius:5px}#rail i{position:absolute;bottom:0;left:0;right:0;background:#966439}#rail span{position:relative;color:white;text-shadow:0 1px 4px black;font:700 14px monospace}#rail button[aria-pressed=true]{outline:2px solid var(--b)}#rail button[aria-pressed=true] i{background:#bd7d39}
+.stats{margin:6px 0 12px;font-size:14px}.stats b{color:var(--ink)}.grid{display:grid;grid-template-columns:1.12fr 1fr;gap:12px;margin:13px 0}
+article{background:#101e29cf;border:1px solid var(--edge);border-radius:16px;padding:15px;min-width:0}
+svg{width:100%;display:block;margin:7px 0;overflow:visible}.key{display:flex;gap:12px;flex-wrap:wrap;font-size:13px}.a{color:var(--a)}.b{color:var(--b)}.c{color:var(--c)}
+#triples{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:9px 0}#triples button{font-size:13px;line-height:1.55;padding:6px 0;min-height:53px}#triples button[aria-pressed=true]{border-color:var(--c);background:#2e2a43;color:white}#triples span{display:block;font-size:12px}
+#detail{font-size:14px;background:#08131d8f;padding:10px;border-radius:9px;min-height:74px}
+summary{cursor:pointer}details p{margin-top:10px;max-width:88ch;font-size:14px}
+@media(max-width:760px){main{padding:14px 10px 36px}body{font-size:13px}.grid{grid-template-columns:1fr;gap:8px}article{padding:11px}.kicker{font-size:10px}.flex,header,nav,.mixer{gap:5px}button,select{padding:4px 8px;min-height:36px}#play{min-width:75px}#rail{gap:3px}#rail button{height:41px}#rail span{font-size:11px}.stats{font-size:12px}.key{font-size:12px;gap:8px}svg{max-height:255px}.mixer{font-size:12px}h2{font-size:16px}#step{font-size:15px}}
+</style>
+<main>
+<header><div><div class="kicker">TRIANGLE PRINCIPLE / 025</div><h1>두 박자 사이</h1></div><div class="flex"><button id="k6">수명 6</button><button id="k8">수명 8</button></div></header>
+<p id="intro"></p>
+<nav><button id="play">▶ 재생</button><button id="prev" aria-label="이전 박동">‹ 이전</button><button id="next" aria-label="다음 박동">다음 ›</button><select aria-label="박동 속도" id="speed"><option value="980">느리게</option><option value="570" selected>보통</option><option value="320">빠르게</option></select><div class="space"></div><output id="step"></output></nav>
+<div id="rail"></div>
+<div class="stats"><small>막대 높이는 유효한 삼각형 수입니다.</small><span id="counts"></span></div>
+<div class="mixer"><button id="both">양쪽</button><button id="inner" class="a">왼쪽 · 안쪽 세 음</button><button id="outer" class="b">오른쪽 · 바깥 두 음</button><button id="mute">음소거</button></div>
+<div class="grid">
+<article><h2>지금의 연결망</h2>
+<svg id="net" viewBox="0 0 400 236" role="img" aria-label="저장과 활동, 선택한 전제 및 결론"></svg>
+<div class="key"><span class="a">━ 활동</span><span style="color:#a5b4c8">━ 저장만</span><span class="b">━ 선택한 두 전제</span><span class="c">┄ 결론 후보</span></div>
+<p style="margin-top:7px">안쪽 세 음 사이에서는 활동 방향이 매번 뒤집힙니다. 바깥으로 향하는 변이 언제 사라졌다가 다시 생기는지 살펴보세요.</p>
+</article>
+<article><h2>이 박동에서 성립한 삼각형</h2>
+<p>경로를 누르면 두 전제와 결론을 표시합니다.</p>
+<div id="triples"></div><div id="detail"></div>
+</article>
+</div>
+<details open><summary>무엇을 듣고 있나요?</summary>
+<p>바흐 코랄 38번을 4분음표당 4회 갱신해 들려준 뒤, 외부 입력이 없는 구간을 반복합니다. 왼쪽에서는 지금 활동하는 안쪽 세 변을 출발음이 낮은 순서로 정렬해 도착음을 차례로 냅니다. 오른쪽에서는 바깥 두 음으로 향하는 변 중 다음에 실제로 활동하는 변의 도착음만 냅니다. 원곡과 구별하기 위해 합성음을 사용하며 두 옥타브 올려 들려줍니다. 이어폰을 권합니다.</p>
+<p id="clock"></p>
+<p>G3에서는 서로 다른 세 음에서 활동한 첫 변과 저장된 둘째 변을 이어 결론을 만듭니다. 이번에는 전제로 쓰인 변이 다른 경로의 결론이 되더라도 바로 다음 활동을 억제합니다. 관측도 같은 제한을 받습니다. 실제로 활동한 변만 수명을 갱신합니다. 화면의 음 이름은 원자료의 표기로, 끝의 ‘-’는 내림표입니다.</p>
+</details>
+</main>
+<script id="frames" type="application/json">{"end":152,"6":{"onset":9,"states":[{"g":[["AA-","BB-",6],["AA-","EE-",6],["AA-","FF",5],["AA-","GG",6],["BB-","AA-",5],["BB-","EE-",4],["BB-","FF",6],["BB-","GG",5],["FF","AA-",6],["FF","BB-",5],["FF","EE-",5],["FF","GG",4]],"f":[["AA-","BB-"],["AA-","EE-"],["AA-","GG"],["BB-","FF"],["FF","AA-"]],"w":[["AA-","BB-","EE-"],["AA-","BB-","FF"],["AA-","BB-","GG"],["BB-","FF","AA-"],["BB-","FF","EE-"],["BB-","FF","GG"],["FF","AA-","BB-"],["FF","AA-","EE-"],["FF","AA-","GG"]]},{"g":[["AA-","BB-",5],["AA-","EE-",5],["AA-","FF",6],["AA-","GG",5],["BB-","AA-",6],["BB-","EE-",3],["BB-","FF",5],["BB-","GG",4],["FF","AA-",5],["FF","BB-",6],["FF","EE-",4],["FF","GG",3]],"f":[["AA-","FF"],["BB-","AA-"],["FF","BB-"]],"w":[["AA-","FF","BB-"],["AA-","FF","EE-"],["AA-","FF","GG"],["BB-","AA-","EE-"],["BB-","AA-","FF"],["BB-","AA-","GG"],["FF","BB-","AA-"],["FF","BB-","EE-"],["FF","BB-","GG"]]},{"g":[["AA-","BB-",6],["AA-","EE-",4],["AA-","FF",5],["AA-","GG",4],["BB-","AA-",5],["BB-","EE-",2],["BB-","FF",6],["BB-","GG",3],["FF","AA-",6],["FF","BB-",5],["FF","EE-",3],["FF","GG",2]],"f":[["AA-","BB-"],["BB-","FF"],["FF","AA-"]],"w":[["AA-","BB-","EE-"],["AA-","BB-","FF"],["AA-","BB-","GG"],["BB-","FF","AA-"],["BB-","FF","EE-"],["BB-","FF","GG"],["FF","AA-","BB-"],["FF","AA-","EE-"],["FF","AA-","GG"]]},{"g":[["AA-","BB-",5],["AA-","EE-",3],["AA-","FF",6],["AA-","GG",3],["BB-","AA-",6],["BB-","EE-",1],["BB-","FF",5],["BB-","GG",2],["FF","AA-",5],["FF","BB-",6],["FF","EE-",2],["FF","GG",1]],"f":[["AA-","FF"],["BB-","AA-"],["FF","BB-"]],"w":[["AA-","FF","BB-"],["AA-","FF","EE-"],["AA-","FF","GG"],["BB-","AA-","EE-"],["BB-","AA-","FF"],["BB-","AA-","GG"],["FF","BB-","AA-"],["FF","BB-","EE-"],["FF","BB-","GG"]]},{"g":[["AA-","BB-",6],["AA-","EE-",2],["AA-","FF",5],["AA-","GG",2],["BB-","AA-",5],["BB-","FF",6],["BB-","GG",1],["FF","AA-",6],["FF","BB-",5],["FF","EE-",1]],"f":[["AA-","BB-"],["BB-","FF"],["FF","AA-"]],"w":[["AA-","BB-","FF"],["AA-","BB-","GG"],["BB-","FF","AA-"],["BB-","FF","EE-"],["FF","AA-","BB-"],["FF","AA-","EE-"],["FF","AA-","GG"]]},{"g":[["AA-","BB-",5],["AA-","EE-",1],["AA-","FF",6],["AA-","GG",1],["BB-","AA-",6],["BB-","EE-",6],["BB-","FF",5],["FF","AA-",5],["FF","BB-",6],["FF","GG",6]],"f":[["AA-","FF"],["BB-","AA-"],["BB-","EE-"],["FF","BB-"],["FF","GG"]],"w":[["AA-","FF","BB-"],["AA-","FF","GG"],["BB-","AA-","EE-"],["BB-","AA-","FF"],["BB-","AA-","GG"],["FF","BB-","AA-"],["FF","BB-","EE-"]]},{"g":[["AA-","BB-",6],["AA-","FF",5],["BB-","AA-",5],["BB-","EE-",5],["BB-","FF",6],["BB-","GG",6],["FF","AA-",6],["FF","BB-",5],["FF","EE-",6],["FF","GG",5]],"f":[["AA-","BB-"],["BB-","FF"],["BB-","GG"],["FF","AA-"],["FF","EE-"]],"w":[["AA-","BB-","EE-"],["AA-","BB-","FF"],["AA-","BB-","GG"],["BB-","FF","AA-"],["BB-","FF","EE-"],["BB-","FF","GG"],["FF","AA-","BB-"]]},{"g":[["AA-","BB-",5],["AA-","EE-",6],["AA-","FF",6],["AA-","GG",6],["BB-","AA-",6],["BB-","EE-",4],["BB-","FF",5],["BB-","GG",5],["FF","AA-",5],["FF","BB-",6],["FF","EE-",5],["FF","GG",4]],"f":[["AA-","EE-"],["AA-","FF"],["AA-","GG"],["BB-","AA-"],["FF","BB-"]],"w":[["AA-","FF","BB-"],["AA-","FF","EE-"],["AA-","FF","GG"],["BB-","AA-","EE-"],["BB-","AA-","FF"],["BB-","AA-","GG"],["FF","BB-","AA-"],["FF","BB-","EE-"],["FF","BB-","GG"]]},{"g":[["AA-","BB-",6],["AA-","EE-",5],["AA-","FF",5],["AA-","GG",5],["BB-","AA-",5],["BB-","EE-",3],["BB-","FF",6],["BB-","GG",4],["FF","AA-",6],["FF","BB-",5],["FF","EE-",4],["FF","GG",3]],"f":[["AA-","BB-"],["BB-","FF"],["FF","AA-"]],"w":[["AA-","BB-","EE-"],["AA-","BB-","FF"],["AA-","BB-","GG"],["BB-","FF","AA-"],["BB-","FF","EE-"],["BB-","FF","GG"],["FF","AA-","BB-"],["FF","AA-","EE-"],["FF","AA-","GG"]]},{"g":[["AA-","BB-",5],["AA-","EE-",4],["AA-","FF",6],["AA-","GG",4],["BB-","AA-",6],["BB-","EE-",2],["BB-","FF",5],["BB-","GG",3],["FF","AA-",5],["FF","BB-",6],["FF","EE-",3],["FF","GG",2]],"f":[["AA-","FF"],["BB-","AA-"],["FF","BB-"]],"w":[["AA-","FF","BB-"],["AA-","FF","EE-"],["AA-","FF","GG"],["BB-","AA-","EE-"],["BB-","AA-","FF"],["BB-","AA-","GG"],["FF","BB-","AA-"],["FF","BB-","EE-"],["FF","BB-","GG"]]},{"g":[["AA-","BB-",6],["AA-","EE-",3],["AA-","FF",5],["AA-","GG",3],["BB-","AA-",5],["BB-","EE-",1],["BB-","FF",6],["BB-","GG",2],["FF","AA-",6],["FF","BB-",5],["FF","EE-",2],["FF","GG",1]],"f":[["AA-","BB-"],["BB-","FF"],["FF","AA-"]],"w":[["AA-","BB-","EE-"],["AA-","BB-","FF"],["AA-","BB-","GG"],["BB-","FF","AA-"],["BB-","FF","EE-"],["BB-","FF","GG"],["FF","AA-","BB-"],["FF","AA-","EE-"],["FF","AA-","GG"]]},{"g":[["AA-","BB-",5],["AA-","EE-",2],["AA-","FF",6],["AA-","GG",2],["BB-","AA-",6],["BB-","FF",5],["BB-","GG",1],["FF","AA-",5],["FF","BB-",6],["FF","EE-",1]],"f":[["AA-","FF"],["BB-","AA-"],["FF","BB-"]],"w":[["AA-","FF","BB-"],["AA-","FF","EE-"],["BB-","AA-","EE-"],["BB-","AA-","FF"],["BB-","AA-","GG"],["FF","BB-","AA-"],["FF","BB-","GG"]]},{"g":[["AA-","BB-",6],["AA-","EE-",1],["AA-","FF",5],["AA-","GG",1],["BB-","AA-",5],["BB-","EE-",6],["BB-","FF",6],["FF","AA-",6],["FF","BB-",5],["FF","GG",6]],"f":[["AA-","BB-"],["BB-","EE-"],["BB-","FF"],["FF","AA-"],["FF","GG"]],"w":[["AA-","BB-","EE-"],["AA-","BB-","FF"],["BB-","FF","AA-"],["BB-","FF","GG"],["FF","AA-","BB-"],["FF","AA-","EE-"],["FF","AA-","GG"]]},{"g":[["AA-","BB-",5],["AA-","FF",6],["BB-","AA-",6],["BB-","EE-",5],["BB-","FF",5],["BB-","GG",6],["FF","AA-",5],["FF","BB-",6],["FF","EE-",6],["FF","GG",5]],"f":[["AA-","FF"],["BB-","AA-"],["BB-","GG"],["FF","BB-"],["FF","EE-"]],"w":[["AA-","FF","BB-"],["AA-","FF","EE-"],["AA-","FF","GG"],["BB-","AA-","FF"],["FF","BB-","AA-"],["FF","BB-","EE-"],["FF","BB-","GG"]]}]},"8":{"onset":11,"states":[{"g":[["AA-","BB-",1],["AA-","EE-",2],["AA-","FF",7],["AA-","GG",8],["FF","AA-",8],["FF","BB-",2],["FF","EE-",3],["FF","GG",7],["GG","AA-",7],["GG","BB-",3],["GG","EE-",4],["GG","FF",8]],"f":[["AA-","GG"],["FF","AA-"],["GG","FF"]],"w":[["AA-","GG","BB-"],["AA-","GG","EE-"],["AA-","GG","FF"],["FF","AA-","BB-"],["FF","AA-","EE-"],["FF","AA-","GG"],["GG","FF","AA-"],["GG","FF","BB-"],["GG","FF","EE-"]]},{"g":[["AA-","EE-",1],["AA-","FF",8],["AA-","GG",7],["FF","AA-",7],["FF","BB-",1],["FF","EE-",2],["FF","GG",8],["GG","AA-",8],["GG","BB-",2],["GG","EE-",3],["GG","FF",7]],"f":[["AA-","FF"],["FF","GG"],["GG","AA-"]],"w":[["AA-","FF","BB-"],["AA-","FF","EE-"],["AA-","FF","GG"],["FF","GG","AA-"],["FF","GG","BB-"],["FF","GG","EE-"],["GG","AA-","EE-"],["GG","AA-","FF"]]},{"g":[["AA-","BB-",8],["AA-","FF",7],["AA-","GG",8],["FF","AA-",8],["FF","EE-",1],["FF","GG",7],["GG","AA-",7],["GG","BB-",1],["GG","EE-",2],["GG","FF",8]],"f":[["AA-","BB-"],["AA-","GG"],["FF","AA-"],["GG","FF"]],"w":[["AA-","GG","BB-"],["AA-","GG","EE-"],["AA-","GG","FF"],["FF","AA-","BB-"],["FF","AA-","GG"],["GG","FF","AA-"],["GG","FF","EE-"]]},{"g":[["AA-","BB-",7],["AA-","EE-",8],["AA-","FF",8],["AA-","GG",7],["FF","AA-",7],["FF","BB-",8],["FF","GG",8],["GG","AA-",8],["GG","EE-",1],["GG","FF",7]],"f":[["AA-","EE-"],["AA-","FF"],["FF","BB-"],["FF","GG"],["GG","AA-"]],"w":[["AA-","FF","BB-"],["AA-","FF","GG"],["FF","GG","AA-"],["FF","GG","EE-"],["GG","AA-","BB-"],["GG","AA-","EE-"],["GG","AA-","FF"]]},{"g":[["AA-","BB-",6],["AA-","EE-",7],["AA-","FF",7],["AA-","GG",8],["FF","AA-",8],["FF","BB-",7],["FF","EE-",8],["FF","GG",7],["GG","AA-",7],["GG","BB-",8],["GG","FF",8]],"f":[["AA-","GG"],["FF","AA-"],["FF","EE-"],["GG","BB-"],["GG","FF"]],"w":[["AA-","GG","BB-"],["AA-","GG","FF"],["FF","AA-","BB-"],["FF","AA-","EE-"],["FF","AA-","GG"],["GG","FF","AA-"],["GG","FF","BB-"],["GG","FF","EE-"]]},{"g":[["AA-","BB-",5],["AA-","EE-",6],["AA-","FF",8],["AA-","GG",7],["FF","AA-",7],["FF","BB-",6],["FF","EE-",7],["FF","GG",8],["GG","AA-",8],["GG","BB-",7],["GG","EE-",8],["GG","FF",7]],"f":[["AA-","FF"],["FF","GG"],["GG","AA-"],["GG","EE-"]],"w":[["AA-","FF","BB-"],["AA-","FF","EE-"],["AA-","FF","GG"],["FF","GG","AA-"],["FF","GG","BB-"],["FF","GG","EE-"],["GG","AA-","BB-"],["GG","AA-","EE-"],["GG","AA-","FF"]]},{"g":[["AA-","BB-",4],["AA-","EE-",5],["AA-","FF",7],["AA-","GG",8],["FF","AA-",8],["FF","BB-",5],["FF","EE-",6],["FF","GG",7],["GG","AA-",7],["GG","BB-",6],["GG","EE-",7],["GG","FF",8]],"f":[["AA-","GG"],["FF","AA-"],["GG","FF"]],"w":[["AA-","GG","BB-"],["AA-","GG","EE-"],["AA-","GG","FF"],["FF","AA-","BB-"],["FF","AA-","EE-"],["FF","AA-","GG"],["GG","FF","AA-"],["GG","FF","BB-"],["GG","FF","EE-"]]},{"g":[["AA-","BB-",3],["AA-","EE-",4],["AA-","FF",8],["AA-","GG",7],["FF","AA-",7],["FF","BB-",4],["FF","EE-",5],["FF","GG",8],["GG","AA-",8],["GG","BB-",5],["GG","EE-",6],["GG","FF",7]],"f":[["AA-","FF"],["FF","GG"],["GG","AA-"]],"w":[["AA-","FF","BB-"],["AA-","FF","EE-"],["AA-","FF","GG"],["FF","GG","AA-"],["FF","GG","BB-"],["FF","GG","EE-"],["GG","AA-","BB-"],["GG","AA-","EE-"],["GG","AA-","FF"]]},{"g":[["AA-","BB-",2],["AA-","EE-",3],["AA-","FF",7],["AA-","GG",8],["FF","AA-",8],["FF","BB-",3],["FF","EE-",4],["FF","GG",7],["GG","AA-",7],["GG","BB-",4],["GG","EE-",5],["GG","FF",8]],"f":[["AA-","GG"],["FF","AA-"],["GG","FF"]],"w":[["AA-","GG","BB-"],["AA-","GG","EE-"],["AA-","GG","FF"],["FF","AA-","BB-"],["FF","AA-","EE-"],["FF","AA-","GG"],["GG","FF","AA-"],["GG","FF","BB-"],["GG","FF","EE-"]]},{"g":[["AA-","BB-",1],["AA-","EE-",2],["AA-","FF",8],["AA-","GG",7],["FF","AA-",7],["FF","BB-",2],["FF","EE-",3],["FF","GG",8],["GG","AA-",8],["GG","BB-",3],["GG","EE-",4],["GG","FF",7]],"f":[["AA-","FF"],["FF","GG"],["GG","AA-"]],"w":[["AA-","FF","BB-"],["AA-","FF","EE-"],["AA-","FF","GG"],["FF","GG","AA-"],["FF","GG","BB-"],["FF","GG","EE-"],["GG","AA-","BB-"],["GG","AA-","EE-"],["GG","AA-","FF"]]},{"g":[["AA-","EE-",1],["AA-","FF",7],["AA-","GG",8],["FF","AA-",8],["FF","BB-",1],["FF","EE-",2],["FF","GG",7],["GG","AA-",7],["GG","BB-",2],["GG","EE-",3],["GG","FF",8]],"f":[["AA-","GG"],["FF","AA-"],["GG","FF"]],"w":[["AA-","GG","BB-"],["AA-","GG","EE-"],["AA-","GG","FF"],["FF","AA-","EE-"],["FF","AA-","GG"],["GG","FF","AA-"],["GG","FF","BB-"],["GG","FF","EE-"]]},{"g":[["AA-","BB-",8],["AA-","FF",8],["AA-","GG",7],["FF","AA-",7],["FF","EE-",1],["FF","GG",8],["GG","AA-",8],["GG","BB-",1],["GG","EE-",2],["GG","FF",7]],"f":[["AA-","BB-"],["AA-","FF"],["FF","GG"],["GG","AA-"]],"w":[["AA-","FF","EE-"],["AA-","FF","GG"],["FF","GG","AA-"],["FF","GG","BB-"],["FF","GG","EE-"],["GG","AA-","BB-"],["GG","AA-","FF"]]},{"g":[["AA-","BB-",7],["AA-","EE-",8],["AA-","FF",7],["AA-","GG",8],["FF","AA-",8],["FF","BB-",8],["FF","GG",7],["GG","AA-",7],["GG","EE-",1],["GG","FF",8]],"f":[["AA-","EE-"],["AA-","GG"],["FF","AA-"],["FF","BB-"],["GG","FF"]],"w":[["AA-","GG","EE-"],["AA-","GG","FF"],["FF","AA-","BB-"],["FF","AA-","EE-"],["FF","AA-","GG"],["GG","FF","AA-"],["GG","FF","BB-"]]},{"g":[["AA-","BB-",6],["AA-","EE-",7],["AA-","FF",8],["AA-","GG",7],["FF","AA-",7],["FF","BB-",7],["FF","EE-",8],["FF","GG",8],["GG","AA-",8],["GG","BB-",8],["GG","FF",7]],"f":[["AA-","FF"],["FF","EE-"],["FF","GG"],["GG","AA-"],["GG","BB-"]],"w":[["AA-","FF","BB-"],["AA-","FF","EE-"],["AA-","FF","GG"],["FF","GG","AA-"],["FF","GG","BB-"],["GG","AA-","BB-"],["GG","AA-","EE-"],["GG","AA-","FF"]]},{"g":[["AA-","BB-",5],["AA-","EE-",6],["AA-","FF",7],["AA-","GG",8],["FF","AA-",8],["FF","BB-",6],["FF","EE-",7],["FF","GG",7],["GG","AA-",7],["GG","BB-",7],["GG","EE-",8],["GG","FF",8]],"f":[["AA-","GG"],["FF","AA-"],["GG","EE-"],["GG","FF"]],"w":[["AA-","GG","BB-"],["AA-","GG","EE-"],["AA-","GG","FF"],["FF","AA-","BB-"],["FF","AA-","EE-"],["FF","AA-","GG"],["GG","FF","AA-"],["GG","FF","BB-"],["GG","FF","EE-"]]},{"g":[["AA-","BB-",4],["AA-","EE-",5],["AA-","FF",8],["AA-","GG",7],["FF","AA-",7],["FF","BB-",5],["FF","EE-",6],["FF","GG",8],["GG","AA-",8],["GG","BB-",6],["GG","EE-",7],["GG","FF",7]],"f":[["AA-","FF"],["FF","GG"],["GG","AA-"]],"w":[["AA-","FF","BB-"],["AA-","FF","EE-"],["AA-","FF","GG"],["FF","GG","AA-"],["FF","GG","BB-"],["FF","GG","EE-"],["GG","AA-","BB-"],["GG","AA-","EE-"],["GG","AA-","FF"]]},{"g":[["AA-","BB-",3],["AA-","EE-",4],["AA-","FF",7],["AA-","GG",8],["FF","AA-",8],["FF","BB-",4],["FF","EE-",5],["FF","GG",7],["GG","AA-",7],["GG","BB-",5],["GG","EE-",6],["GG","FF",8]],"f":[["AA-","GG"],["FF","AA-"],["GG","FF"]],"w":[["AA-","GG","BB-"],["AA-","GG","EE-"],["AA-","GG","FF"],["FF","AA-","BB-"],["FF","AA-","EE-"],["FF","AA-","GG"],["GG","FF","AA-"],["GG","FF","BB-"],["GG","FF","EE-"]]},{"g":[["AA-","BB-",2],["AA-","EE-",3],["AA-","FF",8],["AA-","GG",7],["FF","AA-",7],["FF","BB-",3],["FF","EE-",4],["FF","GG",8],["GG","AA-",8],["GG","BB-",4],["GG","EE-",5],["GG","FF",7]],"f":[["AA-","FF"],["FF","GG"],["GG","AA-"]],"w":[["AA-","FF","BB-"],["AA-","FF","EE-"],["AA-","FF","GG"],["FF","GG","AA-"],["FF","GG","BB-"],["FF","GG","EE-"],["GG","AA-","BB-"],["GG","AA-","EE-"],["GG","AA-","FF"]]}]}}</script>
+<script>
+const $=id=>document.getElementById(id), D=JSON.parse($('frames').textContent)
+const pitch={'EE-':39,FF:41,GG:43,'AA-':44,'BB-':46}
+let k=6,i=0,mix='both',selected='',ctx,playing=false,timer
+const frames=()=>D[k].states
+const has=(edges,a,b)=>edges.some(e=>e[0]==a&&e[1]==b)
+const press=(el,on)=>el.setAttribute('aria-pressed',String(on))
+const core=()=>[...new Set(frames()[0].g.map(e=>e[0]))].sort()
+const sortE=(a,b)=>pitch[a[0]]-pitch[b[0]]||pitch[a[1]]-pitch[b[1]]
+function shape(a,b,idx,ids,color,dash,width){
+ const A=ids[a],B=ids[b],dx=B[0]-A[0],dy=B[1]-A[1],len=Math.hypot(dx,dy)
+ let bend=0
+ if(A[2]&&B[2])bend=19
+ else if(A[2]&&!B[2]&&A[1]>130&&Math.abs(dx)>200)bend=dx<0?-200:200
+ else if(A[1]<100)bend=10
+ const C=[(A[0]+B[0])/2-bend*dy/len,(A[1]+B[1])/2+bend*dx/len]
+ const trim=(P,d)=>{let l=Math.hypot(P[0]-C[0],P[1]-C[1]);return [P[0]+d*(C[0]-P[0])/l,P[1]+d*(C[1]-P[1])/l]}
+ return '<path fill="none" d="M'+trim(A,23)+' Q'+C+' '+trim(B,26)+'" marker-end="url(#m'+idx+')" stroke="'+color+'" stroke-width="'+width+'" '+(dash?'stroke-dasharray="5 4"':'')+'/>'
+}
+function render(){
+ const S=frames(), s=S[i],next=S[(i+1)%S.length],inner=core()
+ const outer=[...new Set(S.flatMap(t=>t.g.map(e=>e[1])))].filter(b=>!inner.includes(b)).sort()
+ const ids={[inner[0]]:[200,39,1],[inner[1]]:[127,156,1],[inner[2]]:[273,156,1],[outer[0]]:[33,61,0],[outer[1]]:[367,61,0]}
+ $('intro').textContent='바흐 코랄 38번 · 안쪽은 두 박동마다, 유효한 삼각형 전체는 '+S.length+'박동마다 돌아옵니다.'
+ $('clock').textContent='악보의 마지막 관측은 '+D.end+'박동입니다. 수명 '+k+'에서는 그 뒤 '+D[k].onset+'박동이 지난 시점부터 보여 줍니다. 저장된 변의 집합은 '+(k+1)+'박동마다 돌아옵니다. 안쪽 활동 방향까지 일치하려면 '+S.length+'박동이 필요합니다. 두 수명에서 안쪽을 구성하는 음도 달라집니다.'
+ $('step').textContent=(i+1)+' / '+S.length
+ $('counts').innerHTML='저장 <b>'+s.g.length+'</b>　활동 <b>'+s.f.length+'</b>　삼각형 <b>'+s.w.length+'</b>'
+ $('rail').innerHTML=S.map((z,j)=>'<button data-i="'+j+'" aria-pressed="'+(j===i)+'" aria-label="'+(j+1)+'번째 박동, 삼각형 '+z.w.length+'개"><i style="height:'+z.w.length*10+'%"></i><span>'+(j+1)+'</span></button>').join('')
+ let tri=s.w.find(w=>w.join()==selected)||s.w.find(([a,b,c])=>!has(s.g,a,c))||s.w.find(([a,b,c])=>!inner.includes(c))||s.w[0]
+ const [a,b,c]=tri
+ const colors=['#72869d','#74ebcf','#ffc481','#d6bcff']
+ let svg='<defs>'+colors.map((color,id)=>'<marker id="m'+id+'" orient="auto" markerWidth="9" markerHeight="9" refX="8" refY="4.5" markerUnits="userSpaceOnUse"><path d="M0,0 L9,4.5 L0,9 Z" fill="'+color+'"/></marker>').join('')+'</defs>'
+ for(const [x,y] of s.g){
+   const active=has(s.f,x,y)
+   svg+=shape(x,y,+active,ids,colors[+active],false,active?2.8:1.3)
+ }
+ svg+=shape(a,b,2,ids,colors[2],false,3.6)+shape(b,c,2,ids,colors[2],false,3.6)+shape(a,c,3,ids,colors[3],true,3.4)
+ for(const [name,[x,y,m]] of Object.entries(ids))svg+='<circle cx="'+x+'" cy="'+y+'" r="21" fill="#0a151e" stroke="'+(m?colors[1]:colors[2])+'" stroke-width="1.6"/><text x="'+x+'" y="'+(y+5)+'" font-family="monospace" font-size="15" fill="white" text-anchor="middle">'+name+'</text>'
+ $('net').innerHTML=svg
+ $('triples').innerHTML=s.w.map((w,j)=>{
+   const yes=has(next.f,w[0],w[2])
+   return '<button data-w="'+j+'" aria-pressed="'+(tri===w)+'">'+w.join('→')+'<span class="'+(yes?'a':'b')+'">'+(yes?'다음 활동':'억제')+'</span></button>'
+ }).join('')
+ const age=s.g.find(e=>e[0]==b&&e[1]==c)[2],yes=has(next.f,a,c)
+ $('detail').innerHTML='<span class="b">'+a+'→'+b+'</span>의 활동이 <span class="b">'+b+'→'+c+'</span>을 읽습니다. 둘째 변은 '+(has(s.f,b,c)?'활동 중':'저장만 된 상태')+'이고 수명은 '+age+'입니다.<br><span class="c">'+a+'→'+c+'</span>'+(yes?(has(s.g,a,c)?'의 다음 활동이 허용됩니다.':'이 새로 생깁니다.'):'도 전제로 쓰여 다음 활동이 억제됩니다.')
+ for(let id of ['both','inner','outer','mute'])press($(id),mix==id)
+ for(let n of [6,8])press($('k'+n),k==n)
+ $('play').textContent=playing?'Ⅱ 정지':'▶ 재생'
+}
+function tone(name,t,d,pan){
+ const osc=ctx.createOscillator(),g=ctx.createGain(),p=ctx.createStereoPanner()
+ osc.frequency.value=440*2**((pitch[name]+24-69)/12)
+ osc.type=pan<0?'sine':'triangle'
+ p.pan.value=pan
+ g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.09,t+.009);g.gain.exponentialRampToValueAtTime(.0001,t+d)
+ osc.connect(g).connect(p).connect(ctx.destination)
+ osc.start(t);osc.stop(t+d+.015)
+}
+function sound(){
+ if(mix=='mute')return
+ ctx??=new AudioContext()
+ if(ctx.state=='suspended')ctx.resume()
+ const S=frames(),inner=core(),t=ctx.currentTime+.02,d=+$('speed').value/1000
+ if(mix!='outer')S[i].f.filter(e=>inner.includes(e[1])).sort(sortE).forEach((e,j)=>tone(e[1],t+j*d*.22,d*.36,-1))
+ if(mix!='inner')S[(i+1)%S.length].f.filter(e=>!inner.includes(e[1])).sort(sortE).forEach((e,j)=>tone(e[1],t+d*(.4+.22*j),d*.36,1))
+}
+function show(n,hear=true){
+ clearTimeout(timer);i=(n+frames().length)%frames().length;render()
+ if(hear)sound()
+ if(playing)timer=setTimeout(()=>show(i+1),+$('speed').value)
+}
+$('play').onclick=()=>{playing=!playing;show(i,playing)}
+$('prev').onclick=()=>show(i-1)
+$('next').onclick=()=>show(i+1)
+$('rail').onclick=e=>{let b=e.target.closest('button');if(b)show(+b.dataset.i)}
+$('triples').onclick=e=>{let b=e.target.closest('button');if(b){selected=frames()[i].w[+b.dataset.w].join();playing=false;show(i,false)}}
+for(let n of [6,8])$('k'+n).onclick=()=>{k=n;selected='';show(0,playing)}
+for(let id of ['both','inner','outer','mute'])$(id).onclick=()=>{mix=id;render()}
+document.addEventListener('visibilitychange',()=>{if(document.hidden){playing=false;show(i,false)}})
+render()
+</script>
+</html>

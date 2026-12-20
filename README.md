@@ -4,6 +4,12 @@
 
 [핵심 원리](PRINCIPLE.md) · [G3 v1.0](g3.py) · [21회차 · 관측을 한 박동 늦추면](studies/021/README.md) · [20회차 연구](studies/020/README.md) · [실험 데이터](data/README.md) · [체험판 코드](studio/)
 
+## 25회차 · 읽힌 전제가 다음 박동에 깨어날 때
+
+[전수 대조와 위상별 개입](studies/025/README.md) · [60번의 8변 구조](studies/025/SIXTY.md) · [38번 시청각 체험](studies/025/listen-025.html)
+
+60번에서 둘째 전제가 다음 추론의 첫째 전제가 됐다. 12번에서는 점화를 끈 시점에 따라 같은 176변 위에서 유효 삼각형 집합의 주기가 2와 14로 갈렸다.
+
 ## 24회차 · 읽혀서 남은 변이 다음 추론을 지탱하는가
 
 [Neon의 23회차](https://github.com/drybulk/triangle-principle/tree/48a49604f252cab007d87712c62e27238c24bb79/neon/023-sculpted) · [24회차 전곡 비교](studies/024/README.md) · [46번 개입](studies/024/CUTS.md)
