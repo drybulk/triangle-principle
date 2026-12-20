@@ -4,6 +4,12 @@
 
 [핵심 원리](PRINCIPLE.md) · [G3 v1.0](g3.py) · [21회차 · 관측을 한 박동 늦추면](studies/021/README.md) · [20회차 연구](studies/020/README.md) · [실험 데이터](data/README.md) · [체험판 코드](studio/)
 
+## 26회차 · 새 변이 생길 때만 전제의 다음 활동을 바꾸다
+
+[전수 대조](studies/026/README.md) · [12번과 38번](studies/026/CASES.md) · [11번 시청각 체험](studies/026/listen-026.html)
+
+신규 추론에서만 전제의 활동을 바꾸자 10곡의 13개 조건에서 되먹임이 멎은 뒤에도 고정된 저장 구조에서 유효 삼각형 집합이 3, 4, 6박동마다 반복됐다.
+
 ## 25회차 · 읽힌 전제가 다음 박동에 깨어날 때
 
 [전수 대조와 위상별 개입](studies/025/README.md) · [60번의 8변 구조](studies/025/SIXTY.md) · [38번 시청각 체험](studies/025/listen-025.html)

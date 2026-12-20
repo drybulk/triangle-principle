@@ -1,0 +1,14 @@
+rate,rule,k,mode,feedback,song,last_change,score_ticks,changed_edges,original_W,cancelled_W,same_G,same_GF_W_orbit,effect
+4,3,5,both,suppress,10,203,200,9,6,6,1,0,B>G|B>G#|GG#>AA|a>B|b>B|cc>B|e>B|f>B|g>B
+4,3,5,active,ignite,32,181,180,1,6,6,1,1,a>g#
+4,3,5,active,suppress,38,157,152,3,6,2,1,0,AA->GG|FF>GG|e->c
+4,3,3,both,ignite,40,116,124,1,3,2,0,0,ee>ff
+4,3,4,both,ignite,40,116,124,1,3,2,0,0,ee>ff
+4,3,4,active,suppress,41,222,220,5,6,6,1,0,B>e|c>e|d>e|f>G#|f>e
+4,3,3,active,ignite,43,228,232,1,3,3,1,1,AA#>BB
+4,3,4,active,ignite,43,229,232,1,3,2,0,0,F#>G
+4,3,3,active,suppress,56,264,252,7,4,2,1,0,F#>B|F#>D|F#>FF#|F#>a|F#>a#|F#>d|F#>e
+8,3,10,active,suppress,10,403,400,25,6,1,0,0,A>AA|B>AA|BB>AA|BB->AA|C>AA|D>AA|E>AA|F>AA|F#>AA|G>AA|G#>AA|GG>AA|GG#>B|GG#>G#|a>AA|b>AA|c>AA|cc>AA|d>AA|dd>AA|e>AA|f>AA|f#>AA|g>AA|g#>AA
+8,3,6,active,ignite,11,877,872,1,3,3,1,0,GG>C
+8,3,6,active,suppress,50,380,376,3,4,1,0,0,B->A|g>B-|g>f
+8,3,8,active,suppress,60,354,360,16,4,1,0,0,cc#>AA|cc#>B|cc#>BB|cc#>C#|cc#>D|cc#>E|cc#>F#|cc#>G#|cc#>a|cc#>b|cc#>c#|cc#>d|cc#>e|cc#>f#|cc#>g|dd>cc#
