@@ -1,0 +1,49 @@
+
+[SCAN] rate=4, rule=5
+  ttl= 1: alive= 0, non_sat= 0, asym= 0, avg_G/TC=0.000, periods={'dead': 60}
+  ttl= 2: alive= 0, non_sat= 0, asym= 0, avg_G/TC=0.000, periods={'dead': 60}
+  ttl= 3: alive= 1, non_sat= 1, asym= 1, avg_G/TC=0.740, periods={'dead': 59, 1: 1}
+  ttl= 4: alive= 6, non_sat= 6, asym= 6, avg_G/TC=0.559, periods={'dead': 54, 1: 6}
+  ttl= 5: alive=25, non_sat=25, asym=25, avg_G/TC=0.583, periods={'dead': 35, 1: 24, 2: 1}
+  ttl= 6: alive=37, non_sat=35, asym=36, avg_G/TC=0.613, periods={'dead': 23, 1: 36, 2: 1}
+  ttl= 8: alive=51, non_sat=49, asym=49, avg_G/TC=0.698, periods={1: 51, 'dead': 9}
+  ttl=12: alive=59, non_sat=50, asym=50, avg_G/TC=0.825, periods={1: 59, 'dead': 1}
+
+[SCAN] rate=4, rule=3
+  ttl= 1: alive= 0, non_sat= 0, asym= 0, avg_G/TC=0.000, periods={'dead': 60}
+  ttl= 2: alive= 0, non_sat= 0, asym= 0, avg_G/TC=0.000, periods={'dead': 60}
+  ttl= 3: alive=36, non_sat=31, asym=31, avg_G/TC=0.697, periods={'dead': 24, 2: 36}
+  ttl= 4: alive=47, non_sat=37, asym=39, avg_G/TC=0.806, periods={'dead': 13, 2: 47}
+  ttl= 5: alive=60, non_sat=28, asym=35, avg_G/TC=0.930, periods={2: 60}
+  ttl= 6: alive=59, non_sat=21, asym=31, avg_G/TC=0.957, periods={2: 59, 'dead': 1}
+  ttl= 8: alive=60, non_sat=16, asym=29, avg_G/TC=0.969, periods={2: 60}
+  ttl=12: alive=59, non_sat= 8, asym=26, avg_G/TC=0.994, periods={'dead': 1, 2: 59}
+
+[SCAN] rate=8, rule=5
+  ttl= 2: alive= 0, non_sat= 0, asym= 0, avg_G/TC=0.000, periods={'dead': 60}
+  ttl= 4: alive= 0, non_sat= 0, asym= 0, avg_G/TC=0.000, periods={'dead': 60}
+  ttl= 6: alive= 0, non_sat= 0, asym= 0, avg_G/TC=0.000, periods={'dead': 60}
+  ttl= 8: alive= 3, non_sat= 3, asym= 3, avg_G/TC=0.474, periods={'dead': 57, 1: 3}
+  ttl=10: alive=20, non_sat=19, asym=20, avg_G/TC=0.525, periods={'dead': 40, 1: 20}
+  ttl=12: alive=27, non_sat=26, asym=27, avg_G/TC=0.597, periods={'dead': 33, 1: 27}
+  ttl=16: alive=45, non_sat=43, asym=43, avg_G/TC=0.669, periods={1: 45, 'dead': 15}
+
+[SCAN] rate=8, rule=3
+  ttl= 2: alive= 0, non_sat= 0, asym= 0, avg_G/TC=0.000, periods={'dead': 60}
+  ttl= 4: alive= 0, non_sat= 0, asym= 0, avg_G/TC=0.000, periods={'dead': 60}
+  ttl= 6: alive=38, non_sat=33, asym=33, avg_G/TC=0.731, periods={'dead': 22, 2: 37, 3: 1}
+  ttl= 8: alive=51, non_sat=42, asym=45, avg_G/TC=0.792, periods={'dead': 9, 2: 51}
+  ttl=10: alive=60, non_sat=29, asym=38, avg_G/TC=0.933, periods={2: 60}
+  ttl=12: alive=60, non_sat=22, asym=32, avg_G/TC=0.949, periods={2: 60}
+  ttl=16: alive=60, non_sat=16, asym=29, avg_G/TC=0.968, periods={2: 60}
+
+[RETIME] rate=4, 1-tick observation delay
+  rule=5, ttl=5: trials=4138, flip=35, diff_G=31, same_G_diff_F=2, songs_G=34/60
+  rule=5, ttl=6: trials=4138, flip=14, diff_G=54, same_G_diff_F=0, songs_G=33/60
+  rule=3, ttl=3: trials=4138, flip=119, diff_G=223, same_G_diff_F=535, songs_G=44/60
+  rule=3, ttl=4: trials=4138, flip=116, diff_G=392, same_G_diff_F=969, songs_G=55/60
+
+[MUTUAL] rate=4, rule=5 (G3) no-input mutual survival dependence
+  ttl=4: states=4381, one_way=85, mutual=33 (5 songs), attractor_mutual=3
+  ttl=5: states=4381, one_way=388, mutual=178 (19 songs), attractor_mutual=6
+  ttl=6: states=4381, one_way=802, mutual=351 (28 songs), attractor_mutual=3
