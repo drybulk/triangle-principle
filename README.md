@@ -4,6 +4,12 @@
 
 [핵심 원리](PRINCIPLE.md) · [G3 v1.0](g3.py) · [21회차 · 관측을 한 박동 늦추면](studies/021/README.md) · [20회차 연구](studies/020/README.md) · [실험 데이터](data/README.md) · [체험판 코드](studio/)
 
+## 27회차 · 같은 결론에 도달한 경로들이 다음 활동을 바꾼다
+
+[합류와 단일 경로 대조](studies/027/README.md) · [1번 호흡 검산](studies/027/BREATH.md) · [시청각 체험](studies/027/listen-breathing.html)
+
+서로 다른 경로의 전제를 각각 복구했을 때 같은 저장 구조에서 장주기가 사라진 사건을 네 곡에서 확인했다. 첫 박동부터 합류에만 되먹임을 허용하는 대조에서는 다른 궤도에 도달했다.
+
 ## 26회차 · 새 변이 생길 때만 전제의 다음 활동을 바꾸다
 
 [전수 대조](studies/026/README.md) · [12번과 38번](studies/026/CASES.md) · [11번 시청각 체험](studies/026/listen-026.html)
