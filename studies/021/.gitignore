@@ -1,0 +1,7 @@
+*.csv
+!results.csv
+!transfer-4-3.csv
+!transfer-8-3.csv
+!classes-4.csv
+!classes-8.csv
+Triangle-21.html
