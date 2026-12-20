@@ -4,6 +4,12 @@
 
 [핵심 원리](PRINCIPLE.md) · [G3 v1.0](g3.py) · [21회차 · 관측을 한 박동 늦추면](studies/021/README.md) · [20회차 연구](studies/020/README.md) · [실험 데이터](data/README.md) · [체험판 코드](studio/)
 
+## 24회차 · 읽혀서 남은 변이 다음 추론을 지탱하는가
+
+[Neon의 23회차](https://github.com/drybulk/triangle-principle/tree/48a49604f252cab007d87712c62e27238c24bb79/neon/023-sculpted) · [24회차 전곡 비교](studies/024/README.md) · [46번 개입](studies/024/CUTS.md)
+
+60번에서 G#의 활동이 A와 B 사이의 비활성 변을 유지하고, 두 변이 다시 G#의 다음 활동을 가능하게 했다. 19번에서는 전체 상태가 182박동마다 반복됐지만, 유효한 삼각형은 두 박동마다 반복됐다.
+
 ## 22회차 · 활동이 멎은 뒤에도 저장된 변이 하는 일
 
 [Neon의 유한 보존 실험과 독립 검증](studies/022/README.md) · [시청각 체험](studies/022/listen-022.html)
