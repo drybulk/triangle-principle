@@ -4,6 +4,12 @@
 
 [핵심 원리](PRINCIPLE.md) · [G3 v1.0](g3.py) · [21회차 · 관측을 한 박동 늦추면](studies/021/README.md) · [20회차 연구](studies/020/README.md) · [실험 데이터](data/README.md) · [체험판 코드](studio/)
 
+## 28회차 · 세 번째 변이 다음 전제가 되기까지
+
+[비동기 시계와 19번 곡의 반복](studies/028/README.md) · [코랄과 피아노 실연 듣기](studies/028/listen-028.html)
+
+같은 시각에 한 변만 발화하면 소모할 전제와 결론이 겹치지 않는다. 19번 곡에서는 한 변의 예약 간격을 바꾸자 같은 73개 저장 변 위에서 삼각형의 반복 시간이 절반으로 줄었다.
+
 ## 27회차 · 같은 결론에 도달한 경로들이 다음 활동을 바꾼다
 
 [합류와 단일 경로 대조](studies/027/README.md) · [1번 호흡 검산](studies/027/BREATH.md) · [시청각 체험](studies/027/listen-breathing.html)
