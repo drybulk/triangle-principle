@@ -4,6 +4,12 @@
 
 [핵심 원리](PRINCIPLE.md) · [G3 v1.0](g3.py) · [21회차 · 관측을 한 박동 늦추면](studies/021/README.md) · [20회차 연구](studies/020/README.md) · [실험 데이터](data/README.md) · [체험판 코드](studio/)
 
+## 30회차 · 같은 변이 어느 삼각형에서 생겼는가
+
+[최소 표현과 비동기 대조](studies/030/README.md) · [38번의 한 박동 개입](studies/030/CASE38.md) · [정수 MIDI 실연](studies/030/PIANO.md)
+
+결론이 자기 전제를 복원하는 경우에만 생성 경로를 읽었다. 15번 곡에서 저장과 활동, 수명이 같아도 경유지 하나의 차이가 11박동 뒤 저장 변을 갈랐다.
+
 ## 29회차 · 한 변에 여러 사건이 도착하면
 
 [예약 처리와 유효 삼각형 주기](studies/029/README.md) · [실연 시각 검산](studies/029/PIANO.md) · [세 규칙 대조 청취](studies/029/listen-029.html)
