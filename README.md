@@ -4,6 +4,12 @@
 
 [핵심 원리](PRINCIPLE.md) · [G3 v1.0](g3.py) · [21회차 · 관측을 한 박동 늦추면](studies/021/README.md) · [20회차 연구](studies/020/README.md) · [실험 데이터](data/README.md) · [체험판 코드](studio/)
 
+## 31회차 · 생성 관계를 일반 변으로 읽으면
+
+[접속과 무한 확장](studies/031/README.md) · [38번 접속 제거](studies/031/CASE38.md) · [관계 노드만의 추론을 한 건씩 제외한 실연](studies/031/PIANO.md)
+
+BWV 848에서 관계 사이의 연결 한 건을 다시 만들지 못하게 하자 입력이 끊긴 뒤 음 사이의 신규 변도 달라졌다. 모든 새 추론에 서로 다른 이름을 부여하는 G3는 수명 1에서도 발산했다.
+
 ## 30회차 · 같은 변이 어느 삼각형에서 생겼는가
 
 [최소 표현과 비동기 대조](studies/030/README.md) · [38번의 한 박동 개입](studies/030/CASE38.md) · [정수 MIDI 실연](studies/030/PIANO.md)

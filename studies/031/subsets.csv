@@ -1,0 +1,8 @@
+song,t,x,z,pivots,chosen,F_diff,new_diff,W_diff
+1,36,c,f#,B d e,B,2,1,7
+1,36,c,f#,B d e,d,2,1,7
+1,36,c,f#,B d e,e,0,0,0
+1,36,c,f#,B d e,B d,2,1,7
+1,36,c,f#,B d e,B e,0,0,0
+1,36,c,f#,B d e,d e,0,0,0
+1,36,c,f#,B d e,B d e,0,0,0
