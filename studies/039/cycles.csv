@@ -1,0 +1,7 @@
+arm,stateStart,period,wPeriod,Gafter,Fafter
+atomic,208,1,1,728,728
+cut,209,1,1,0,0
+frozen,209,1,1,0,0
+restore,208,1,1,728,728
+mute,91,2,2,12,9
+muteCut,94,1,1,0,0

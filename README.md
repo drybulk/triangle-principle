@@ -4,6 +4,12 @@
 
 [핵심 원리](PRINCIPLE.md) · [G3 v1.0](g3.py) · [21회차 · 관측을 한 박동 늦추면](studies/021/README.md) · [20회차 연구](studies/020/README.md) · [실험 데이터](data/README.md) · [체험판 코드](studio/)
 
+## 39회차 · 한 발음 묶음의 변들이 서로를 읽는 시점
+
+[엔진 대조와 34번 곡 단일 경로 절제](studies/039/README.md) · [입력 묶음의 기하](studies/039/GEOMETRY.md)
+
+34번 곡에서 같은 박동의 D→d와 d→g가 만나면 728변 고정점에 도달했고 만나지 못하면 소멸했다. 실제 입력에 없는 순서를 주입하면 두 결과가 모두 가능했다.
+
 ## 38회차 · 공유 매개와 사건 시계의 관측 판정
 
 [같은 이웃과 두 시계](studies/038/README.md) · [37회차 표본 분해](studies/038/OVERLAP.md)

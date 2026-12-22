@@ -1,0 +1,5 @@
+world,k,n,orders,change,dW,dP,permChange,valid,sensitiveValid,dWpre,dGpre,dH,dWpost,dGpost,dWnext,dGnext,branchG,persist
+bach,4,219,3564,208,238,238,1878,213,202,48,189,189,41,189,23,147,208,2
+bach,8,219,3564,111,124,124,921,213,110,55,104,101,55,101,47,93,111,14
+liszt,4,1,6,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+schubert,4,8,162,0,0,0,0,8,0,0,0,0,0,0,0,0,0,0
