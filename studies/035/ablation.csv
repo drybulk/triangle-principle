@@ -1,0 +1,7 @@
+pass,pos,n,solo,dropWZero,leftZero,rightZero,eligible,priorZero,priorLost,preserve,isolated
+1,False,32,17,16,16,17,32,14,15,14,14
+1,True,24,21,20,20,20,24,17,20,17,17
+2,False,229,12,11,10,11,229,23,23,23,10
+2,True,88,5,5,5,5,88,9,10,9,2
+3,False,223,0,0,0,0,223,13,13,13,0
+3,True,86,0,0,0,0,86,9,9,9,0
