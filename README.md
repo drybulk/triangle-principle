@@ -4,6 +4,12 @@
 
 [핵심 원리](PRINCIPLE.md) · [G3 v1.0](g3.py) · [21회차 · 관측을 한 박동 늦추면](studies/021/README.md) · [20회차 연구](studies/020/README.md) · [실험 데이터](data/README.md) · [체험판 코드](studio/)
 
+## 36회차 · 두 전제를 만난 순서와 세 번째 변의 방향
+
+[세 가지 형태와 관측 순서](studies/036/README.md) · [사전 정의](studies/036/PLAN.md) · [비음악 대조](studies/036/TEXT.md)
+
+공통 출발형의 방향 편향은 경로 재배열에서도 나타났다. BWV 848에서는 두 끝점 사이에 실제로 변이 생기는 빈도가 재배열 때보다 높았다.
+
 ## 35회차 · 같은 직전 관계에서 갈리는 진행
 
 [코랄 교차 대조와 선행 쓰기 절제](studies/035/README.md) · [BWV 848 전곡](studies/035/PIANO.md)
