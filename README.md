@@ -4,6 +4,12 @@
 
 [핵심 원리](PRINCIPLE.md) · [G3 v1.0](g3.py) · [21회차 · 관측을 한 박동 늦추면](studies/021/README.md) · [20회차 연구](studies/020/README.md) · [실험 데이터](data/README.md) · [체험판 코드](studio/)
 
+## 37회차 · 최근 음의 재등장과 공유 매개의 기여
+
+[세 조건 비교와 완성 시차](studies/037/README.md) · [사전 정의](studies/037/PLAN.md) · [추가 피아노 실연](studies/037/EXTRA.md)
+
+최근 변의 시각을 정확히 맞춘 리스트와 슈베르트에서는 공유 매개의 우위가 일관되지 않았다. 경과한 발음 횟수와 근접한 시각을 맞추면 지연 완성의 차이가 남아 두 시간 기준을 분리했다.
+
 ## 36회차 · 두 전제를 만난 순서와 세 번째 변의 방향
 
 [세 가지 형태와 관측 순서](studies/036/README.md) · [사전 정의](studies/036/PLAN.md) · [비음악 대조](studies/036/TEXT.md)
