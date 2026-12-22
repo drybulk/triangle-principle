@@ -1,0 +1,9 @@
+set -eu
+python trial.py
+python forks.py
+python blind.py
+python tracks.py
+python extra.py
+python other.py
+python verify.py
+python paired.py
