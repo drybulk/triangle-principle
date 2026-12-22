@@ -4,6 +4,12 @@
 
 [핵심 원리](PRINCIPLE.md) · [G3 v1.0](g3.py) · [21회차 · 관측을 한 박동 늦추면](studies/021/README.md) · [20회차 연구](studies/020/README.md) · [실험 데이터](data/README.md) · [체험판 코드](studio/)
 
+## 33회차 · 출발 활동이 끊긴 뒤의 역할 교체
+
+[재기동과 두 역할의 절제](studies/033/README.md) · [입구를 잃은 뒤의 실연](studies/033/PIANO.md)
+
+27번 곡에서 순수 XOR는 출발 활성이 여섯 박동 끊긴 내부 노드에 새 출구를 만들었다. 이전 출구가 만료된 뒤 새 출구의 최초 생성과 실제 사용이 모두 원음 추론에 필요했다.
+
 ## 32회차 · 기존 노드가 과거 문맥을 전달하는 순간
 
 [60곡과 고정 내부 노드](studies/032/README.md) · [BWV 848 예약 절제](studies/032/PIANO.md)
