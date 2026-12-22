@@ -4,6 +4,12 @@
 
 [핵심 원리](PRINCIPLE.md) · [G3 v1.0](g3.py) · [21회차 · 관측을 한 박동 늦추면](studies/021/README.md) · [20회차 연구](studies/020/README.md) · [실험 데이터](data/README.md) · [체험판 코드](studio/)
 
+## 38회차 · 공유 매개와 사건 시계의 관측 판정
+
+[같은 이웃과 두 시계](studies/038/README.md) · [37회차 표본 분해](studies/038/OVERLAP.md)
+
+최근 이웃을 맞추고 관측 창을 바꾸면 공유 매개의 지연 우위가 일관되지 않았다. 다음 엔진 대조에서는 한 발음 묶음에서 나온 여러 변이 어떻게 서로의 전제가 되는지 조사한다.
+
 ## 37회차 · 최근 음의 재등장과 공유 매개의 기여
 
 [세 조건 비교와 완성 시차](studies/037/README.md) · [사전 정의](studies/037/PLAN.md) · [추가 피아노 실연](studies/037/EXTRA.md)
