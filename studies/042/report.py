@@ -1,0 +1,15 @@
+import pandas as pd
+d=pd.read_csv('loss.csv')
+q=d[(d.swap==0)&(d.cut=='all')].copy()
+q['read']=(q.paths>0).astype(int);q['write']=(q.lost>0).astype(int)
+k=['clock','rule','ttl','arm']
+a=q.groupby(k)[['read','paths','new','write','future','late','diffG','change','hitChange','fchange']].sum()
+b=q[q.valid==1].groupby(k)[['size','eligible','hit','ranked','uniform','baseline','cutScore','fscore']].sum().round(4)
+a.join(b).to_csv('report.csv')
+c=pd.read_csv('swap.csv')
+c.groupby(k+['kind'])[['now','future','late','store','pred','hit','active']].sum().to_csv('exchange.csv')
+assert len(q)==1584 and q.baseN.min()>=1 and not ((q['lost']==0)&(q.future>0)).any()
+print(a.join(b).query('clock=="score"').to_string())
+print(c.query('kind==2&clock=="score"').groupby(k)[['now','future','late','pred','hit']].sum())
+print(d.query('arm=="flat"&clock=="score"&rule=="XOR"').groupby(['ttl','cut'])[['paths','new','lost','future','late','change','hitChange']].sum())
+print(q.query('clock=="score"&rule=="XOR"&ttl==4&valid==1').groupby('arm')[['eligible','ranked','baseline','cutScore']].sum())
