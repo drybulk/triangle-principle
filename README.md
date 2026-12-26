@@ -4,6 +4,12 @@
 
 [핵심 원리](PRINCIPLE.md) · [G3 v1.0](g3.py) · [21회차 · 관측을 한 박동 늦추면](studies/021/README.md) · [20회차 연구](studies/020/README.md) · [실험 데이터](data/README.md) · [체험판 코드](studio/)
 
+## 44회차 · 세계가 다시 쓴 파생 변의 수명
+
+[재읽힘과 공고화 대조](studies/044/README.md) · [네 기호 장기 진단](studies/044/MINI.md)
+
+실제 재접촉으로 변의 기한을 연장하면 8박동 뒤에도 새 추론에 필요한 경우가 생겼다. 같은 수의 후보 안에 정답을 더 많이 남겼지만 한 개 선택은 온라인 기준선을 넘지 못했다.
+
 ## 43회차 · 경험의 시차와 비대체 쓰기
 
 [두 단계 절제와 후보 예산](studies/043/README.md) · [10번 곡](studies/043/CASE10.md) · [다섯 노드 진단](studies/043/MINI.md)
