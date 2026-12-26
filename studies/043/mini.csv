@@ -1,0 +1,49 @@
+case,swap,k,rule,t,omit,before,W,P,G,cutW,cutP,cutG,stage1,stage2
+pivot,0,1,G3,4,dbc,bc ce,bce,be,be,bce,be,be,0,0
+pivot,0,1,G3,5,dbc,be,,,,,,,0,0
+pivot,0,1,XOR,4,dbc,bc ce,,,,,,,0,0
+pivot,0,1,XOR,5,dbc,,,,,,,,0,0
+pivot,0,2,G3,4,dbc,bc ce db,bce,be,bc be ce,bce,be,bc be ce,0,0
+pivot,0,2,G3,5,dbc,bc be ce,,,be,,,be,0,0
+pivot,0,2,XOR,4,dbc,bc ce db,dbc,dc,bc ce dc,dbc,,bc ce,1,1
+pivot,0,2,XOR,5,dbc,bc ce dc,dce,de,dc de,,,,1,1
+pivot,0,3,G3,4,dbc,ab bc ce db,bce,be,bc be ce db,bce,be,bc be ce db,0,0
+pivot,0,3,G3,5,dbc,bc be ce db,,,bc be ce,,,bc be ce,0,0
+pivot,0,3,XOR,4,dbc,ab bc ce db,abc dbc,ac dc,ac bc ce db dc,abc dbc,ac,ac bc ce db,1,1
+pivot,0,3,XOR,5,dbc,ac bc ce db dc,ace dce,ae de,ac ae bc ce dc de,ace,ae,ac ae bc ce,1,1
+pivot,1,1,G3,4,abc,bc ce,bce,be,be,bce,be,be,0,0
+pivot,1,1,G3,5,abc,be,,,,,,,0,0
+pivot,1,1,XOR,4,abc,bc ce,,,,,,,0,0
+pivot,1,1,XOR,5,abc,,,,,,,,0,0
+pivot,1,2,G3,4,abc,ab bc ce,bce,be,bc be ce,bce,be,bc be ce,0,0
+pivot,1,2,G3,5,abc,bc be ce,,,be,,,be,0,0
+pivot,1,2,XOR,4,abc,ab bc ce,abc,ac,ac bc ce,abc,,bc ce,1,1
+pivot,1,2,XOR,5,abc,ac bc ce,ace,ae,ac ae,,,,1,1
+pivot,1,3,G3,4,abc,ab bc ce db,bce,be,ab bc be ce,bce,be,ab bc be ce,0,0
+pivot,1,3,G3,5,abc,ab bc be ce,,,bc be ce,,,bc be ce,0,0
+pivot,1,3,XOR,4,abc,ab bc ce db,abc dbc,ac dc,ab ac bc ce dc,abc dbc,dc,ab bc ce dc,1,1
+pivot,1,3,XOR,5,abc,ab ac bc ce dc,ace dce,ae de,ac ae bc ce dc de,dce,de,bc ce dc de,1,1
+diamond,0,1,G3,4,abc,bc ce xc,bce xce,be xe,be xe,bce xce,be xe,be xe,0,0
+diamond,0,1,G3,5,abc,be xe,,,,,,,0,0
+diamond,0,1,XOR,4,abc,bc ce xc,,,,,,,0,0
+diamond,0,1,XOR,5,abc,,,,,,,,0,0
+diamond,0,2,G3,4,abc,ab bc ce xc,bce xce,be xe,bc be ce xc xe,bce xce,be xe,bc be ce xc xe,0,0
+diamond,0,2,G3,5,abc,bc be ce xc xe,,,be xe,,,be xe,0,0
+diamond,0,2,XOR,4,abc,ab bc ce xc,abc,ac,ac bc ce xc,abc,,bc ce xc,1,1
+diamond,0,2,XOR,5,abc,ac bc ce xc,ace,ae,ac ae,,,,1,1
+diamond,0,3,G3,4,abc,ab ax bc ce xc,bce xce,be xe,ab bc be ce xc xe,bce xce,be xe,ab bc be ce xc xe,0,0
+diamond,0,3,G3,5,abc,ab bc be ce xc xe,,,bc be ce xc xe,,,bc be ce xc xe,0,0
+diamond,0,3,XOR,4,abc,ab ax bc ce xc,abc axc,ac,ab ac bc ce xc,abc axc,ac,ab ac bc ce xc,0,0
+diamond,0,3,XOR,5,abc,ab ac bc ce xc,ace,ae,ac ae bc ce xc,ace,ae,ac ae bc ce xc,0,0
+diamond,1,1,G3,4,axc,bc ce xc,bce xce,be xe,be xe,bce xce,be xe,be xe,0,0
+diamond,1,1,G3,5,axc,be xe,,,,,,,0,0
+diamond,1,1,XOR,4,axc,bc ce xc,,,,,,,0,0
+diamond,1,1,XOR,5,axc,,,,,,,,0,0
+diamond,1,2,G3,4,axc,ax bc ce xc,bce xce,be xe,bc be ce xc xe,bce xce,be xe,bc be ce xc xe,0,0
+diamond,1,2,G3,5,axc,bc be ce xc xe,,,be xe,,,be xe,0,0
+diamond,1,2,XOR,4,axc,ax bc ce xc,axc,ac,ac bc ce xc,axc,,bc ce xc,1,1
+diamond,1,2,XOR,5,axc,ac bc ce xc,ace,ae,ac ae,,,,1,1
+diamond,1,3,G3,4,axc,ab ax bc ce xc,bce xce,be xe,ax bc be ce xc xe,bce xce,be xe,ax bc be ce xc xe,0,0
+diamond,1,3,G3,5,axc,ax bc be ce xc xe,,,bc be ce xc xe,,,bc be ce xc xe,0,0
+diamond,1,3,XOR,4,axc,ab ax bc ce xc,abc axc,ac,ac ax bc ce xc,abc axc,ac,ac ax bc ce xc,0,0
+diamond,1,3,XOR,5,axc,ac ax bc ce xc,ace,ae,ac ae bc ce xc,ace,ae,ac ae bc ce xc,0,0
