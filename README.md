@@ -4,6 +4,12 @@
 
 [핵심 원리](PRINCIPLE.md) · [G3 v1.0](g3.py) · [21회차 · 관측을 한 박동 늦추면](studies/021/README.md) · [20회차 연구](studies/020/README.md) · [실험 데이터](data/README.md) · [체험판 코드](studio/)
 
+## 51회차 · 외부 실행과 내부 재생을 한 박동 동안 구별하면
+
+[출처 경계와 단일 절제](studies/051/README.md) · [마당 취소](studies/051/field/README.md) · [코랄 회귀](studies/051/CHORALE.md)
+
+외부 활성만 인정하면 마당의 세 오승격을 막지만 원시 세계에서 필요했던 내부 매개도 잃는다. 같은 그래프에 한 박동의 출처 차이만 남겨 그 뒤의 추론이 갈리는 경우를 확인했다.
+
 ## 50회차 · 행동을 취소해도 같은 감각이 왔을 때
 
 [공고화와 국소 강등](studies/050/README.md) · [폐쇄루프](studies/050/field/README.md) · [단일 절제](studies/050/CASE.md) · [코랄](studies/050/CHORALE.md)
