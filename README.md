@@ -4,6 +4,12 @@
 
 [핵심 원리](PRINCIPLE.md) · [G3 v1.0](g3.py) · [21회차 · 관측을 한 박동 늦추면](studies/021/README.md) · [20회차 연구](studies/020/README.md) · [실험 데이터](data/README.md) · [체험판 코드](studio/)
 
+## 49회차 · 결론이 맞았을 때 남은 전제
+
+[결론 적중과 전제 공고화](studies/049/README.md) · [마당 실측 재생](studies/049/field/README.md) · [코랄 회귀](studies/049/CHORALE.md)
+
+행동만 질의하면 128박동 뒤 28개 배치에서 두 결과를 구별했다. 실제 결과가 도착하기 전에 배경을 바꿔도 구별되는 사례는 새 규칙에서 찾지 못했다.
+
 ## 48회차 · 행동과 감각 사이의 연결은 어떻게 생기는가
 
 [원시 행동·감각과 생성 경로](studies/048/README.md) · [마당 반사실](studies/048/field/README.md) · [시차](studies/048/LAG.md) · [강등 4,662건](studies/048/CHORALE.md)
