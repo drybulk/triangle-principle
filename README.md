@@ -4,6 +4,12 @@
 
 [핵심 원리](PRINCIPLE.md) · [G3 v1.0](g3.py) · [21회차 · 관측을 한 박동 늦추면](studies/021/README.md) · [20회차 연구](studies/020/README.md) · [실험 데이터](data/README.md) · [체험판 코드](studio/)
 
+## 50회차 · 행동을 취소해도 같은 감각이 왔을 때
+
+[공고화와 국소 강등](studies/050/README.md) · [폐쇄루프](studies/050/field/README.md) · [단일 절제](studies/050/CASE.md) · [코랄](studies/050/CHORALE.md)
+
+선행 배경 두 종류에서 행동을 구별한 네 배치가 있었다. 마당에서는 실제 행동을 취소해도 내부에서 같은 변이 활성화돼 외생 감각과의 연결을 공고화했다.
+
 ## 49회차 · 결론이 맞았을 때 남은 전제
 
 [결론 적중과 전제 공고화](studies/049/README.md) · [마당 실측 재생](studies/049/field/README.md) · [코랄 회귀](studies/049/CHORALE.md)
