@@ -4,6 +4,12 @@
 
 [핵심 원리](PRINCIPLE.md) · [G3 v1.0](g3.py) · [21회차 · 관측을 한 박동 늦추면](studies/021/README.md) · [20회차 연구](studies/020/README.md) · [실험 데이터](data/README.md) · [체험판 코드](studio/)
 
+## 52회차 · 장기 관계를 두 종류로 나누면
+
+[네 상태와 단일 입력 가림](studies/052/README.md) · [마당](studies/052/field/README.md) · [코랄](studies/052/CHORALE.md) · [공용 검사](studies/052/gate/README.md)
+
+기존 두 비트로 직접 관측 보호를 재현했다. 원시 세계의 한 이력에서는 장기 변 네 개의 강등을 허용해야 두 행동을 다시 구별했다.
+
 ## 51회차 · 외부 실행과 내부 재생을 한 박동 동안 구별하면
 
 [출처 경계와 단일 절제](studies/051/README.md) · [마당 취소](studies/051/field/README.md) · [코랄 회귀](studies/051/CHORALE.md)

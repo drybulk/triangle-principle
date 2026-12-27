@@ -1,0 +1,7 @@
+masked,kind,n,lostAny,gainAny,audioLost,linkLost,motorLost,lostW128,lostP128
+0,history,958,324,131,8,9,7,751,669
+0,off,11,5,0,0,0,0,10,10
+0,on,11,0,0,0,0,0,3,2
+0,query,11,2,0,2,0,0,2,2
+1,history,1148,381,147,10,6,8,874,758
+1,query,12,7,1,1,0,0,7,1

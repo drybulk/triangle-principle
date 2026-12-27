@@ -1,0 +1,4 @@
+engine,chain,inputs,D_to_C,C_to_D,C_to_L,peakG,peakC,peakL,movesDifferentFromPinOnSameStream,bytes
+CueC,743a703ba45f1a30,149,1,0,1,55,1,21,643,2882
+MissC,fd6d05a37d1ba8ed,148,1,1,0,52,1,21,692,2882
+AbsentC,4baca5f544785aee,166,2,2,0,51,1,22,641,2882
