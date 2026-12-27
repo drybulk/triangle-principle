@@ -1,0 +1,9 @@
+cut,oldActive,newDerived,drop,at128,at256,actions,exact,oldPersists,newMissing,stableMissing
+none,12,12,12,12,12,12,12,0,0,0
+oldRead,0,12,0,0,0,12,0,12,0,0
+newWrite,12,0,12,0,0,12,0,0,12,0
+dropOnly,12,12,0,0,0,12,0,12,0,0
+confirmation,12,12,0,0,0,12,0,12,12,0
+query,12,12,12,0,0,12,0,0,12,0
+afterGap,0,12,0,0,0,12,0,12,0,0
+allOff,12,12,0,0,0,12,0,12,0,0

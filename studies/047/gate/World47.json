@@ -1,0 +1,45 @@
+{
+ "answers": {
+  "ok": true,
+  "what": "all of them mean something to the world"
+ },
+ "time": {
+  "ok": true,
+  "what": "an answer takes 0.4 ms (1 in 100 more than 2.5), covers 1.0 ticks, and comes too late for real time 0.0 % of the time"
+ },
+ "memory": {
+  "ok": true,
+  "what": "the process holds 27 MB; its state is 2.9 kB (0.1 sent, in 0 ms) and grows by 0 bytes an observation; 2 GB would not be full for years"
+ },
+ "life": {
+  "ok": true,
+  "what": "1000 observations answered; aeebe6482767678c is the sum of this life",
+  "seconds": 14.7
+ },
+ "again": {
+  "ok": true,
+  "what": "ok",
+  "seconds": 0.4
+ },
+ "restored": {
+  "ok": true,
+  "what": "3 times, and each time it was the same inside",
+  "seconds": 0.7
+ },
+ "cut": {
+  "ok": true,
+  "what": "ok",
+  "seconds": 0.7
+ },
+ "forgetting": {
+  "ok": true,
+  "what": "ok",
+  "seconds": 0.5
+ },
+ "absence": {
+  "ok": true,
+  "what": "ok",
+  "seconds": 0.1
+ },
+ "ok": true
+}

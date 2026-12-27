@@ -4,6 +4,12 @@
 
 [핵심 원리](PRINCIPLE.md) · [G3 v1.0](g3.py) · [21회차 · 관측을 한 박동 늦추면](studies/021/README.md) · [20회차 연구](studies/020/README.md) · [실험 데이터](data/README.md) · [체험판 코드](studio/)
 
+## 47회차 · 공존과 수정에 필요한 경험
+
+[행동과 문맥 검사](studies/047/README.md) · [코랄 재청취](studies/047/CHORALE.md) · [마당 1차 관문](studies/047/gate/README.md)
+
+직전 활성으로 수정할 관계를 좁힐 수 있었지만 관측을 한 박동 늦추면 실패했다. 마당 세 조건은 기본 검사를 통과했고, 코랄에서는 장기 선택성이 개선되지 않았다.
+
 ## 46회차 · 행동을 구별하는 안정 상태와 공통 관측
 
 [보존과 읽기 절제](studies/046/README.md) · [코랄 회귀](studies/046/CHORALE.md)
