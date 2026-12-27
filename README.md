@@ -4,6 +4,12 @@
 
 [핵심 원리](PRINCIPLE.md) · [G3 v1.0](g3.py) · [21회차 · 관측을 한 박동 늦추면](studies/021/README.md) · [20회차 연구](studies/020/README.md) · [실험 데이터](data/README.md) · [체험판 코드](studio/)
 
+## 48회차 · 행동과 감각 사이의 연결은 어떻게 생기는가
+
+[원시 행동·감각과 생성 경로](studies/048/README.md) · [마당 반사실](studies/048/field/README.md) · [시차](studies/048/LAG.md) · [강등 4,662건](studies/048/CHORALE.md)
+
+행동과 무관한 배경이 행동→결과 변을 생성하는 데 필요할 수 있었다. 내부에서 오래 재생성되는 관계도 두 행동의 정답을 안정적으로 가르지 못했다.
+
 ## 47회차 · 공존과 수정에 필요한 경험
 
 [행동과 문맥 검사](studies/047/README.md) · [코랄 재청취](studies/047/CHORALE.md) · [마당 1차 관문](studies/047/gate/README.md)

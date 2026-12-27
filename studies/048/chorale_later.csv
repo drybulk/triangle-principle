@@ -1,0 +1,11 @@
+left,right,cells,budget,leftSeen,rightSeen
+I,inactive,0,0,0,0
+I,W,0,0,0,0
+I,both,0,0,0,0
+W,inactive,430,431,117.33333333333,109.5
+W,I,0,0,0,0
+W,both,0,0,0,0
+both,inactive,0,0,0,0
+both,I,0,0,0,0
+both,W,0,0,0,0
+active,inactive,430,431,117.33333333333,109.5

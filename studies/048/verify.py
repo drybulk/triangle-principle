@@ -1,0 +1,35 @@
+import pandas as pd
+d=pd.read_csv('raw.csv')
+f=pd.read_csv('first.csv')
+s=pd.read_csv('counter.csv')
+k=pd.read_csv('pairs.csv')
+z=pd.read_csv('tail.csv')
+assert len(d)==4*2*3*3*3*2*9*5
+assert not d.query('split==1 and readout in ["G","W","sole","added"]').hit.any()
+assert not d.query('split==1 and readout in ["G","W","sole"]').background.any()
+assert (s.query("noise=='locked'").sameG==4).all()
+assert (s.query('t==lag').motorBits==8).all()
+assert (s.query('noise=="locked" and t==lag').bgBits==8).all()
+assert (k.via==k.preVia).all()
+assert (k.Pboth==0).all() and (k.addedBoth==0).all()
+assert not z[['Gpair','Wpair','Ppair','inducedPair','deltaPair']].any().any()
+assert (z.period%z.Wperiod==0).all()
+assert len(z)==5184
+assert (z.anyG.gt(0)==z.newActionEdges.gt(0)).all()
+assert (z.groupby('arm').size()==1296).all()
+D=d.query("split==0 and wait in [0,16,128]").groupby(['arm','wait','noise','readout'])[['n','hit','opposite','background','only','both','empty','different','one']].sum()
+D.round(7).to_csv("summary.csv")
+Z=z.assign(has=z.anyG>0).groupby("arm").agg({'has':'sum','period':'max','start':'max','Wperiod':'max'})
+print(Z)
+p=pd.read_csv('field_graph.csv')
+h=p.query("t==5 and other==42 and hs==1")
+assert len(h)==52*4 and (h.velocityG & h.soundG).all()
+assert (p.query('t==137').velocityW==0).all()
+assert (p.query('t==137').soundW==0).all()
+a=pd.read_csv('chorale_cut.csv').set_index('origin')
+assert a.loc['active','n']==4662 and a.loc['W','n']==4660
+print('checks passed')
+path=pd.read_csv('path.csv').set_index('condition')
+assert path.loc['baseline','signal']==48 and path.loc['cutZX','signal']==0
+assert path.loc['cutZX','noise']==48 and path.loc['cutXZ','noise']==0 and path.loc['cutXZ','signal']==48
+assert h.muteVelocityG.all()

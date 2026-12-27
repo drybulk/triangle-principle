@@ -1,0 +1,7 @@
+condition,n,signal,noise,backward
+baseline,48,48,48,48
+removeBackground,48,0,0,48
+cutZX,48,0,48,48
+cutXZ,48,48,0,48
+cutRestX,48,0,48,48
+cutUX,48,0,48,48
