@@ -1,0 +1,4 @@
+arm,seed,clock,t,phase,action,upMask,downMask
+absentConfirm,4,7,14785,0,3,32,0
+cueConfirm,3,9,21606,0,3,32,0
+cueConfirm,4,9,14788,0,1,32,0

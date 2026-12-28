@@ -4,6 +4,12 @@
 
 [핵심 원리](PRINCIPLE.md) · [G3 v1.0](g3.py) · [21회차 · 관측을 한 박동 늦추면](studies/021/README.md) · [20회차 연구](studies/020/README.md) · [실험 데이터](data/README.md) · [체험판 코드](studio/)
 
+## 58회차 · 빈 박동에서 생성과 망각을 함께 멈추면
+
+[대칭 시계 비교](studies/058/README.md) · [전제 수명 절제](studies/058/premise/README.md) · [신호 이후 반사실](studies/058/post/README.md) · [코랄 회귀](studies/058/chorale/README.md)
+
+코랄에서 전역 동시 정지는 완전 포화를 없앴지만 원래 선택성에는 미치지 못했다. 마당에서 추가 경로 하나를 가려도 쓰기는 같았고, 한 전제의 수명을 맞추자 이후 해당 변의 활성 차이 36건이 사라졌다.
+
 ## 57회차 · 수명을 사건으로 세면
 
 [네 시계의 비교](studies/057/README.md) · [첫 양성 이후의 음식 제거](studies/057/post/README.md) · [코랄 회귀](studies/057/chorale/README.md)

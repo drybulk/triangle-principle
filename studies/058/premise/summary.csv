@@ -1,0 +1,9 @@
+arm,t,clock,H,worldTick,action,sign,pivot,nPresent,nRemoved,remainingBeats,premises,Fedges,Gedges,readEdges,differentW,differentCount,equalCount,changedTriples,oneCutSame,allCutDiff,allCutF,ttlU,ttlV,ttlP,ttlR,diffBytes,oneTTLMatches,firstFH,firstFT,firstStateP,firstStateR,ttlDiff,incidentTTL,singleFvsP,singleFvsR
+cueConfirm,21593,1,1649,22417,1,5,32,14,13,27165,28,0,1,1,255,255,0,255,1,1,1,1,32,1,4,34,0,-1,-1,NA,NA,34,34,0,0
+cueConfirm,21594,1,1647,22417,1,5,32,14,13,27165,28,0,1,1,255,255,0,255,1,1,1,1,32,1,4,34,0,-1,-1,NA,NA,34,34,0,0
+cueConfirm,21593,2,1649,22417,1,5,32,13,12,27165,26,1,1,1,196,196,0,196,1,1,1,32,5,1,4,34,0,13432,28309,D1,-,34,34,36,0
+cueConfirm,21594,2,1647,22417,1,5,32,13,12,27165,26,1,1,1,196,196,0,196,1,1,1,32,5,1,4,34,0,13430,28309,D1,-,34,34,36,0
+missConfirm,23516,1,4373,25702,1,5,32,18,17,20595,36,0,1,1,84,84,0,84,1,1,1,1,32,1,4,34,0,-1,-1,NA,NA,34,34,0,0
+missConfirm,23517,1,4371,25702,1,5,32,18,17,20595,36,0,1,1,84,84,0,84,1,1,1,1,32,1,4,34,0,-1,-1,NA,NA,34,34,0,0
+missConfirm,23516,2,6707,26869,1,5,32,20,19,18261,40,0,1,1,72,72,0,72,1,1,1,32,5,1,4,34,0,-1,-1,NA,NA,34,34,0,0
+missConfirm,23517,2,6705,26869,1,5,32,20,19,18261,40,0,1,1,72,72,0,72,1,1,1,32,5,1,4,34,0,-1,-1,NA,NA,34,34,0,0
