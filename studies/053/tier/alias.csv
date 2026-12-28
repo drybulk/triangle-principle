@@ -1,0 +1,15 @@
+arm,seed,t,left,awake_unexposed_same_after,same_before_and_input,prior_example_t
+cueConfirm,4,31582,0.0,433,372,28106
+cueConfirm,4,31583,-0.5,404,401,28107
+cueConfirm,4,31584,0.0,433,372,28106
+cueConfirm,4,31585,-0.5,404,401,28107
+cueConfirm,4,31586,0.0,433,372,28106
+cueConfirm,4,31587,-0.5,404,401,28107
+cueConfirm,4,31588,0.0,433,372,28106
+absentConfirm,4,30984,-0.5,414,408,27844
+absentConfirm,4,30985,-0.5,431,392,27845
+absentConfirm,4,30986,-0.5,414,408,27844
+absentConfirm,4,30987,-0.5,431,392,27845
+absentConfirm,4,30988,-0.5,414,408,27844
+absentConfirm,4,30989,-0.5,431,392,27845
+absentConfirm,4,30990,-0.5,414,408,27844

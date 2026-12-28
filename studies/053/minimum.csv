@@ -1,0 +1,3 @@
+mode,start,budget,end_states,clean,path,strict,strict_path,fixed,fixed_path
+Ponly,0,3,588326,1,67.4_,1,67.4_,1,67.4_
+Ponly,92,3,51700,2,100.2_111.2_,2,100.2_111.2_,2,100.2_111.2_

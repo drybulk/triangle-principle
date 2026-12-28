@@ -4,6 +4,12 @@
 
 [핵심 원리](PRINCIPLE.md) · [G3 v1.0](g3.py) · [21회차 · 관측을 한 박동 늦추면](studies/021/README.md) · [20회차 연구](studies/020/README.md) · [실험 데이터](data/README.md) · [체험판 코드](studio/)
 
+## 53회차 · 장기 관계를 보존하고 읽기만 가리면
+
+[저장과 읽기](studies/053/README.md) · [한 삼각형과 두 시점](studies/053/MINIMUM.md) · [마당 Tier 1](studies/053/tier/SCORE.md)
+
+네 변이 모두 장기 상태인 뒤에도 두 번의 읽기 가림으로 구별이 회복됐다. 마당의 먹이 노출 14틱에서는 비노출 시점에도 같은 엔진 상태와 입력이 나타났다.
+
 ## 52회차 · 장기 관계를 두 종류로 나누면
 
 [네 상태와 단일 입력 가림](studies/052/README.md) · [마당](studies/052/field/README.md) · [코랄](studies/052/CHORALE.md) · [공용 검사](studies/052/gate/README.md)

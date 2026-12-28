@@ -1,0 +1,5 @@
+arm,ticks,up,down,confirm,noUpDown
+pin,290304,0,0,0,290304
+cueConfirm,290304,1628,0,92,288880
+missConfirm,290304,2040,1664,84,287320
+absentConfirm,290304,1804,784,88,288128
