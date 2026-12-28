@@ -4,6 +4,12 @@
 
 [핵심 원리](PRINCIPLE.md) · [G3 v1.0](g3.py) · [21회차 · 관측을 한 박동 늦추면](studies/021/README.md) · [20회차 연구](studies/020/README.md) · [실험 데이터](data/README.md) · [체험판 코드](studio/)
 
+## 56회차 · 실행하지 않은 행동에 붙은 신호
+
+[허브와 승격](studies/056/README.md) · [감각 전파](studies/056/prop/README.md) · [코랄 회귀](studies/056/chorale/README.md)
+
+두 활성 방향의 다중 승격에서 행동→신호 C가 다섯 번 생겼지만 직전 섭취 행동과 일치한 경우는 없었다. 감각 차이는 이후 새 신호를 받으면 가장 빨리 7틱 뒤에 명령을 갈랐다.
+
 ## 55회차 · 행동을 쓰지 않아도 일어난 발화
 
 [질의 직전과 직후](studies/055/README.md) · [감각 대조](studies/055/vision/README.md) · [승격 기회](studies/055/signals.csv)

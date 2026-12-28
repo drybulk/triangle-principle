@@ -1,0 +1,8 @@
+arm,seed,encoding,multi,t,phase,action,upMask,downMask
+absentConfirm,4,0,2,14785,0,3,32,0
+cueConfirm,3,0,2,21606,0,1,32,0
+cueConfirm,3,0,2,21606,0,3,32,0
+cueConfirm,4,0,2,14788,0,1,32,0
+cueConfirm,4,2,2,14788,0,2,32,0
+missConfirm,4,0,2,14785,0,2,32,0
+missConfirm,4,0,2,14791,1,2,0,32

@@ -1,0 +1,13 @@
+seed,arm,ticks,promotions,demotions,confirmed,inactive
+3,pin,1000,0,0,0,1000
+3,cueConfirm,1000,379,0,16,902
+3,missConfirm,1000,5004,4982,12,194
+3,absentConfirm,1000,1274,911,9,358
+4,pin,1000,0,0,0,1000
+4,cueConfirm,1000,366,0,12,893
+4,missConfirm,1000,5275,5245,14,193
+4,absentConfirm,1000,1061,803,7,553
+5,pin,1000,0,0,0,1000
+5,cueConfirm,1000,286,0,13,905
+5,missConfirm,1000,3649,3629,10,263
+5,absentConfirm,1000,1123,772,9,439

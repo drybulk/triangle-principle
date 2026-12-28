@@ -1,0 +1,7 @@
+arm,seed,encoding,multi,t,action,sign,first,firstF,second,secondF,path,num,previous,eat,same
+absentConfirm,4,0,2,14785,3,5,1,0,1,1,1,13,4,1,0
+cueConfirm,3,0,2,21606,1,5,1,0,1,1,1,23,4,1,0
+cueConfirm,3,0,2,21606,3,5,1,0,1,1,1,23,4,1,0
+cueConfirm,4,0,2,14788,1,5,1,0,1,1,1,2,4,1,0
+cueConfirm,4,2,2,14788,2,5,1,0,1,1,1,10,4,1,0
+missConfirm,4,0,2,14785,2,5,1,0,1,1,1,3,4,1,0

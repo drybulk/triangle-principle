@@ -1,0 +1,9 @@
+arm,signal,checks,growth_B_per_obs,life
+pin,ON,9,0,1000 observations answered; 9fea38f1e729b0cc is the sum of this life
+pin,OFF,9,0,1000 observations answered; 9fea38f1e729b0cc is the sum of this life
+cueConfirm,ON,9,0,1000 observations answered; 9fea38f1e729b0cc is the sum of this life
+cueConfirm,OFF,9,0,1000 observations answered; 9fea38f1e729b0cc is the sum of this life
+missConfirm,ON,9,0,1000 observations answered; 9fea38f1e729b0cc is the sum of this life
+missConfirm,OFF,9,0,1000 observations answered; 9fea38f1e729b0cc is the sum of this life
+absentConfirm,ON,9,0,1000 observations answered; 9fea38f1e729b0cc is the sum of this life
+absentConfirm,OFF,9,0,1000 observations answered; 9fea38f1e729b0cc is the sum of this life
