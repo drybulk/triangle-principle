@@ -1,0 +1,13 @@
+arm,seed,observations,pure_match,state_bytes,wrapped
+pin,3,128,1,2949,3130
+cueConfirm,3,128,1,2949,3130
+missConfirm,3,128,1,2949,3130
+absentConfirm,3,128,1,2949,3130
+pin,4,128,1,2949,3130
+cueConfirm,4,128,1,2949,3130
+missConfirm,4,128,1,2949,3130
+absentConfirm,4,128,1,2949,3130
+pin,5,128,1,2949,3130
+cueConfirm,5,128,1,2949,3130
+missConfirm,5,128,1,2949,3130
+absentConfirm,5,128,1,2949,3130

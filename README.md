@@ -4,6 +4,12 @@
 
 [핵심 원리](PRINCIPLE.md) · [G3 v1.0](g3.py) · [21회차 · 관측을 한 박동 늦추면](studies/021/README.md) · [20회차 연구](studies/020/README.md) · [실험 데이터](data/README.md) · [체험판 코드](studio/)
 
+## 54회차 · 삼각형 예측으로 행동을 선택하면
+
+[마당 실측과 국소 판정](studies/054/README.md) · [음식 제거](studies/054/tier/CAUSAL.md) · [같은 상태가 돌아온 두 시점](studies/054/local/README.md)
+
+섭취 13회는 모두 네 후보가 동점일 때 나왔다. 같은 이력에서 전체 상태와 입력이 반복돼도 앞서 성공한 읽기 가림을 반복하면 구별이 사라졌다.
+
 ## 53회차 · 장기 관계를 보존하고 읽기만 가리면
 
 [저장과 읽기](studies/053/README.md) · [한 삼각형과 두 시점](studies/053/MINIMUM.md) · [마당 Tier 1](studies/053/tier/SCORE.md)

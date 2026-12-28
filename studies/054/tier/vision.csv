@@ -1,0 +1,16 @@
+arm,seed,offset,ready,sleep,t,intervention,rays_changed,action_changed,usable_present,action_present,use_present,bend_use_present,eat_present,forced_eat_present,usable_removed,action_removed,use_removed,bend_use_removed,eat_removed,forced_eat_removed,delta_use,delta_bend_use,delta_eat,q_diff,mask_diff,vote_diff,tie
+absentConfirm,3,1,0,,1,placed,1,0,1,"{""move"":[1.0,0.0]}",0,0,0,1,0,"{""move"":[1.0,0.0]}",0,0,0,0,0,0,0,1,1,0,1
+absentConfirm,4,1,0,,1,placed,1,0,1,"{""move"":[1.0,0.0]}",0,0,0,1,0,"{""move"":[1.0,0.0]}",0,0,0,0,0,0,0,1,1,0,1
+absentConfirm,5,1,0,,1,placed,1,0,1,"{""move"":[1.0,0.0]}",0,0,0,1,0,"{""move"":[1.0,0.0]}",0,0,0,0,0,0,0,1,1,0,1
+cueConfirm,3,1,0,,1,placed,1,0,1,"{""move"":[1.0,0.0]}",0,0,0,1,0,"{""move"":[1.0,0.0]}",0,0,0,0,0,0,0,1,1,0,1
+cueConfirm,4,1,0,,1,placed,1,0,1,"{""move"":[1.0,0.0]}",0,0,0,1,0,"{""move"":[1.0,0.0]}",0,0,0,0,0,0,0,1,1,0,1
+cueConfirm,5,1,0,,1,placed,1,0,1,"{""move"":[1.0,0.0]}",0,0,0,1,0,"{""move"":[1.0,0.0]}",0,0,0,0,0,0,0,1,1,0,1
+missConfirm,3,1,0,,1,placed,1,0,1,"{""move"":[1.0,0.0]}",0,0,0,1,0,"{""move"":[1.0,0.0]}",0,0,0,0,0,0,0,1,1,0,1
+missConfirm,4,1,0,,1,placed,1,0,1,"{""move"":[1.0,0.0]}",0,0,0,1,0,"{""move"":[1.0,0.0]}",0,0,0,0,0,0,0,1,1,0,1
+missConfirm,5,1,0,,1,placed,1,0,1,"{""move"":[1.0,0.0]}",0,0,0,1,0,"{""move"":[1.0,0.0]}",0,0,0,0,0,0,0,1,1,0,1
+pin,3,1,0,,1,placed,1,0,1,"{""move"":[1.0,0.0]}",0,0,0,1,0,"{""move"":[1.0,0.0]}",0,0,0,0,0,0,0,1,1,0,1
+pin,4,1,0,,1,placed,1,0,1,"{""move"":[1.0,0.0]}",0,0,0,1,0,"{""move"":[1.0,0.0]}",0,0,0,0,0,0,0,1,1,0,1
+pin,5,1,0,,1,placed,1,0,1,"{""move"":[1.0,0.0]}",0,0,0,1,0,"{""move"":[1.0,0.0]}",0,0,0,0,0,0,0,1,1,0,1
+random,3,1,0,,1,placed,1,0,1,"{""move"":[1.0,0.0]}",0,0,0,1,0,"{""move"":[1.0,0.0]}",0,0,0,0,0,0,0,1,1,0,1
+random,4,1,0,,1,placed,1,0,1,"{""move"":[1.0,0.0]}",0,0,0,1,0,"{""move"":[1.0,0.0]}",0,0,0,0,0,0,0,1,1,0,1
+random,5,1,0,,1,placed,1,0,1,"{""move"":[1.0,0.0]}",0,0,0,1,0,"{""move"":[1.0,0.0]}",0,0,0,0,0,0,0,1,1,0,1

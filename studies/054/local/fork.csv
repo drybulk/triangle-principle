@@ -1,0 +1,11 @@
+scope,score,n,readOnly,hideOnly,both,neither,nonfixedEither
+all,clean,16384,68,86,4,16226,10573
+all,strict,16384,68,86,4,16226,10573
+balanced,clean,630,0,4,0,626,384
+balanced,strict,630,0,4,0,626,384
+fixed,clean,5811,37,57,4,5713,0
+fixed,strict,5811,37,57,4,5713,0
+lastOnly,clean,24,0,1,0,23,17
+lastOnly,strict,24,0,1,0,23,17
+time,clean,243,0,6,0,237,141
+time,strict,243,0,6,0,237,141

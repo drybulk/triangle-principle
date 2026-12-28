@@ -1,0 +1,5 @@
+mask80,mask116,beforeEqual,afterEqual,only405at116,lostPat116,query128,preperiod,statePeriod,Wperiod,cleanPhases,strictPhases
+0,0,0,0,0,0,0:0:2/0:0:2,40,1,1,0,0
+0,1,0,0,0,0,0:0:2/0:0:2,40,1,1,0,0
+1,0,1,0,1,0,0:1:2/0:1:2,6,1,1,1,1
+1,1,1,1,1,1,0:0:0/0:0:0,84,6,6,0,0
