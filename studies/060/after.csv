@@ -1,0 +1,5 @@
+arm,seed,signalTick,laterOpportunities,C45ticks,available,pivotal,C45drop
+M5missConfirmON,3,21582,0,1,0,0,1
+M6absentConfirmON,4,14834,0,21166,1683,1433,0
+M7absentConfirmON,3,21528,0,14472,746,651,0
+M7missConfirmON,4,14785,0,3,1,0,1

@@ -4,6 +4,12 @@
 
 [핵심 원리](PRINCIPLE.md) · [G3 v1.0](g3.py) · [21회차 · 관측을 한 박동 늦추면](studies/021/README.md) · [20회차 연구](studies/020/README.md) · [실험 데이터](data/README.md) · [체험판 코드](studio/)
 
+## 60회차 · 마당에서 승격 이후 다시 만났는가
+
+[폐쇄루프 결과](studies/060/README.md) · [시드별 성적](studies/060/score.csv) · [네 노드 반례와 코랄](studies/060/chorale/README.md)
+
+실제 섭취 뒤 승격된 두 장기 연결의 표를 각각 가리면 총 2,084틱에서 명령이 달라졌다. 네 승격 사례 모두 그 뒤의 먹이 기회가 없었다. 신호 ON의 27회 섭취는 모두 네 행동이 동점일 때 나왔다.
+
 ## 59회차 · 경유지를 열어 준 활동의 출처
 
 [마당과 코랄](studies/059/README.md) · [국소 절제](studies/059/local.csv) · [수명 만료](studies/059/expiry/README.md)
