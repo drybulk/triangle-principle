@@ -1,0 +1,5 @@
+clock,trials,visible,stored4,active4,C4,vote4,allPositive,nonTie,top4,unique4,diffAct,changeNoC,changeNoD,n_WH,first_WH,n_WaH,first_WaH,n_PH,first_PH,n_FH,first_FH,n_voteT,first_voteT,n_actT,first_actT,n_present4T,first_present4T,n_actNoCT,first_actNoCT,n_actNoDT,first_actNoDT,n_positive4T,first_positive4T
+0,16,4,5,2,0,3,3,0,6,0,0,0,0,4,1,0,-1,0,-1,0,-1,0,-1,0,-1,0,-1,0,-1,0,-1,0,-1
+1,16,4,16,16,0,0,0,0,6,0,0,0,0,4,1,4,1647,0,-1,0,-1,0,-1,0,-1,0,-1,0,-1,0,-1,0,-1
+2,16,4,16,16,0,0,0,0,6,0,0,0,0,4,1,4,1647,0,-1,0,-1,0,-1,0,-1,0,-1,0,-1,0,-1,0,-1
+3,16,4,16,15,0,1,0,2,6,1,0,0,1,4,1,0,-1,0,-1,0,-1,0,-1,0,-1,0,-1,0,-1,0,-1,0,-1

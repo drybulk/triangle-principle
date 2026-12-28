@@ -4,6 +4,12 @@
 
 [핵심 원리](PRINCIPLE.md) · [G3 v1.0](g3.py) · [21회차 · 관측을 한 박동 늦추면](studies/021/README.md) · [20회차 연구](studies/020/README.md) · [실험 데이터](data/README.md) · [체험판 코드](studio/)
 
+## 57회차 · 수명을 사건으로 세면
+
+[네 시계의 비교](studies/057/README.md) · [첫 양성 이후의 음식 제거](studies/057/post/README.md) · [코랄 회귀](studies/057/chorale/README.md)
+
+목적지 시계에서 4→양성은 최장 42,436박동 동안 유지됐다. 첫 양성 이후 16개 기회 모두 이 변이 활성 상태라 XOR로 읽지 못했다.
+
 ## 56회차 · 실행하지 않은 행동에 붙은 신호
 
 [허브와 승격](studies/056/README.md) · [감각 전파](studies/056/prop/README.md) · [코랄 회귀](studies/056/chorale/README.md)

@@ -1,0 +1,17 @@
+clock,arm,action,ageLeft,firstF,secondF,promote45,storedC45,quietC45,active45,readPlusMask
+0,pin,4,4,1,1,0,0,0,1,0
+0,cueConfirm,4,4,1,1,0,0,0,1,0
+0,missConfirm,4,4,1,1,0,0,0,1,0
+0,absentConfirm,4,4,1,1,0,0,0,1,0
+1,pin,4,4,1,1,0,0,0,1,0
+1,cueConfirm,4,4,1,1,0,0,0,1,0
+1,missConfirm,4,4,1,1,0,0,0,1,0
+1,absentConfirm,4,4,1,1,0,0,0,1,0
+2,pin,4,2,1,1,0,0,0,1,0
+2,cueConfirm,4,2,1,1,0,0,0,1,0
+2,missConfirm,4,2,1,1,0,0,0,1,0
+2,absentConfirm,4,2,1,1,0,0,0,1,0
+3,pin,4,2,1,0,0,0,0,0,12
+3,cueConfirm,4,2,1,0,1,1,1,0,12
+3,missConfirm,4,2,1,0,1,1,1,0,12
+3,absentConfirm,4,2,1,0,1,1,1,0,12
