@@ -4,6 +4,12 @@
 
 [핵심 원리](PRINCIPLE.md) · [G3 v1.0](g3.py) · [21회차 · 관측을 한 박동 늦추면](studies/021/README.md) · [20회차 연구](studies/020/README.md) · [실험 데이터](data/README.md) · [체험판 코드](studio/)
 
+## 59회차 · 경유지를 열어 준 활동의 출처
+
+[마당과 코랄](studies/059/README.md) · [국소 절제](studies/059/local.csv) · [수명 만료](studies/059/expiry/README.md)
+
+외부 입력이 도착한 노드에서 기존 파생 변의 재점화를 제한하자 코랄 missConfirm이 179.76점으로 개선됐다. 마당에서 실제 섭취 행동이 승격됐지만 양성을 고정하면 교체한 행동까지 승격됐다.
+
 ## 58회차 · 빈 박동에서 생성과 망각을 함께 멈추면
 
 [대칭 시계 비교](studies/058/README.md) · [전제 수명 절제](studies/058/premise/README.md) · [신호 이후 반사실](studies/058/post/README.md) · [코랄 회귀](studies/058/chorale/README.md)
