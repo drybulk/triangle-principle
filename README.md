@@ -4,6 +4,12 @@
 
 [핵심 원리](PRINCIPLE.md) · [G3 v1.0](g3.py) · [21회차 · 관측을 한 박동 늦추면](studies/021/README.md) · [20회차 연구](studies/020/README.md) · [실험 데이터](data/README.md) · [체험판 코드](studio/)
 
+## 55회차 · 행동을 쓰지 않아도 일어난 발화
+
+[질의 직전과 직후](studies/055/README.md) · [감각 대조](studies/055/vision/README.md) · [승격 기회](studies/055/signals.csv)
+
+빈 박동에서도 9,596틱이 똑같이 차단됐다. 물체 수 입력은 음식 제거 28/44쌍을 구별했지만 같은 순간에 행동별 신호 예측을 바꾸지 못했다.
+
 ## 54회차 · 삼각형 예측으로 행동을 선택하면
 
 [마당 실측과 국소 판정](studies/054/README.md) · [음식 제거](studies/054/tier/CAUSAL.md) · [같은 상태가 돌아온 두 시점](studies/054/local/README.md)
