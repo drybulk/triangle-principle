@@ -1,0 +1,5 @@
+mode,law,prefixEqual,missingNoLink,linkChanges,sameSenseOmitted,holdChanges,noStep,emptyStepsChanged,rollback
+6,missConfirm,768,357,411,12288,12197,2304,12272,14336
+6,absentConfirm,768,357,411,12288,12269,2304,12288,14336
+7,missConfirm,768,357,411,12288,12262,2304,12287,14336
+7,absentConfirm,768,357,411,12288,12283,2304,12288,14336
