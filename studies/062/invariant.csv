@@ -1,0 +1,15 @@
+arm,zero_target,identical
+M0absentConfirmOFF,12,12
+M0absentConfirmON,11,11
+M0missConfirmOFF,12,12
+M0missConfirmON,12,12
+M5absentConfirmOFF,12,12
+M5absentConfirmON,8,8
+M5missConfirmOFF,12,12
+M5missConfirmON,16,16
+M6absentConfirmOFF,12,12
+M6absentConfirmON,9,9
+M6missConfirmOFF,12,12
+M6missConfirmON,8,8
+M7absentConfirmON,9,9
+M7missConfirmON,8,8
