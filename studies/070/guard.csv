@@ -1,0 +1,5 @@
+mode,law,rollback,null,active,allocs,clock,priority,sufficient
+6,missConfirm,9216,128,9216,0,4732,0,96
+6,absentConfirm,9216,128,9216,0,4732,0,96
+7,missConfirm,9216,128,9216,0,4732,0,96
+7,absentConfirm,9216,128,9216,0,4732,0,96
