@@ -1,0 +1,53 @@
+#include "core.hpp"
+static long allocs;
+void* operator new(size_t n){allocs++;if(auto p=malloc(n))return p;throw bad_alloc();}
+void operator delete(void*p)noexcept{free(p);}
+void operator delete(void*p,size_t)noexcept{free(p);}
+Rows input(B x,bool bi){Rows i{};i[0]=x;return bi?pulses(x):i;}
+Rows pairIn(int j,bool bi){return input(bit(1+j%2)|bit(3+j/2),bi);}
+int main(){
+ ofstream check("guard.csv");
+ check<<"mode,law,rollback,null,active,allocs,coOnly,localOnly\n";
+ for(int mode:{6,7})for(string law:{"missConfirm","absentConfirm"}){
+  Kernel q{6,mode,law,true,true};
+  int diffCo=0,diffClock=0,back=0,neutral=0,active=0;long heap=0;
+  for(int bi:{0,1})for(int seed=0;seed<24;seed++){
+   Packed state;Graph old;G off;mt19937 rng(45100+seed);
+   int arr[4];Count c;
+   for(int half:{0,1}){
+    c={};int goal=half?6:9;
+    for(int t=32*half;t<32*(half+1);t++){
+     if(t%4==0){iota(arr,arr+4,0);for(int j=3;j>0;j--)swap(arr[j],arr[rng()%(j+1)]);}
+     int j=arr[t%4],p=0;G g=unpack(state);
+     auto tick=[&](Rows i){
+      G shadow=g,one=g,two=g;Count d;auto start=allocs;
+      q.tick(g,i,true,c);q.tick(shadow,i,false,d);q.tick(off,i,false,d);
+      Kernel{6,mode,law,false,true}.tick(one,i,true,d);
+      Kernel{6,mode,law,true,false}.tick(two,i,true,d);
+      heap+=allocs-start;
+      diffCo+=memcmp(&one,&g,sizeof g)!=0;
+      diffClock+=memcmp(&two,&g,sizeof g)!=0;
+      R small{};copy_n(i.begin(),6,small.begin());step60(old,6,small,law,mode);
+      Graph narrow;G b=unpack(pack(off));
+      for(int u=0;u<40;u++){
+       narrow.g[u]=b.g[u];narrow.f[u]=b.f[u];narrow.derived[u]=b.derived[u];narrow.longer[u]=b.longer[u];
+       memcpy(narrow.life[u],b.life[u],40);
+      }
+      assert(!memcmp(&old,&narrow,2880));back++;
+      if(!used(shadow,48) && !used(g,48))assert(!memcmp(&g,&shadow,sizeof g));
+      active+=memcmp(&g,&shadow,sizeof g)!=0;
+     };
+     tick(pairIn(j,bi));tick(input(goal&bit(j)?32:0,bi));tick({});state=pack(g);
+    }
+   }
+  }
+  G a,b;Count d;
+  for(int t=0;t<128;t++){
+   Rows i=t%3?pulses(bit(1+t%5)):Rows{};
+   Kernel{6,mode,law}.tick(a,i,true,d);q.tick(b,i,true,d);
+   assert(!memcmp(&a,&b,sizeof a)&&a.infer({48,8,4,true,wide::World})==q.predict(b));neutral++;
+  }
+  assert(diffCo&&diffClock&&active&&!heap&&!d.fire&&!d.recruit);
+  check<<mode<<','<<law<<','<<back<<','<<neutral<<','<<active<<','<<heap<<','<<diffCo<<','<<diffClock<<'\n';
+ }
+}
