@@ -1,0 +1,10 @@
+tape,t,stage,s,postSignalLag,pre45,pivots,writeDelta,firstVoteDelta,firstChoiceDelta,original,altered,tie,plus,minus,altPlus,altMinus
+M5absentConfirmON-4,14784,A,32,-1,D,4,0,-1,-1,0,0,0,0,0,0,0
+M5missConfirmON-3,21582,S,31,0,D,2,0,-1,-1,0,0,0,0,0,0,0
+M5missConfirmON-3,21582,A,31,0,C,8,0,-1,-1,0,0,0,0,0,0,0
+M5missConfirmON-3,21583,S,31,1,C,1,1,-1,-1,0,0,0,0,0,0,0
+M5missConfirmON-3,21583,A,31,1,D,11,0,-1,-1,0,0,0,0,0,0,0
+M6missConfirmON-4,14785,S,31,0,D,1,1,14791,14791,2,1,1,6,0,0,0
+M6missConfirmON-4,14787,S,31,2,D,3,0,-1,-1,0,0,0,0,0,0,0
+M6missConfirmON-4,14789,S,31,4,D,4,0,-1,-1,0,0,0,0,0,0,0
+M6missConfirmON-4,14790,S,31,5,D,7,0,-1,-1,0,0,0,0,0,0,0
