@@ -1,0 +1,9 @@
+mode,law,kind,rollback,signals,neutral,active,packed,allocations,slot47
+6,missConfirm,1,5632,5632,4608,1023,5632,0,1
+6,missConfirm,2,5632,5632,2835,2796,5632,0,1
+7,missConfirm,1,5632,5632,4608,1024,5632,0,1
+7,missConfirm,2,5632,5632,2842,2790,5632,0,1
+6,absentConfirm,1,5632,5632,4622,1007,5632,0,1
+6,absentConfirm,2,5632,5632,2870,2755,5632,0,1
+7,absentConfirm,1,5632,5632,4608,1024,5632,0,1
+7,absentConfirm,2,5632,5632,2840,2792,5632,0,1
