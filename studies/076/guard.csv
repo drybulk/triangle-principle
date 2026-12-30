@@ -1,0 +1,3 @@
+rule,rollback,nullSteps,reads,firmTest,foldTest
+3,4096,192,64,1,1
+4,4096,192,64,1,1
