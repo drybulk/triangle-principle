@@ -1,0 +1,5 @@
+rule,bytes,rollbackBoth,nullSteps,positiveReads,firstPreserved,qualifiedRecovered,rejectedRestored,refuted
+23,2304,8192,192,64,1,1,1,1
+33,2304,8192,192,64,1,1,1,1
+24,2304,8192,192,64,1,1,1,1
+34,2304,8192,192,64,1,1,1,1
